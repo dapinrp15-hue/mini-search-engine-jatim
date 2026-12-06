@@ -1,25 +1,35 @@
-# Pencarian Wisata & Kuliner Jawa Timur Lintas Bahasa
+# Mini Search Engine Wisata & Kuliner Jawa Timur (Cross-Lingual ID-EN)
 
-Mini search engine lintas bahasa (Indonesia–Inggris) untuk topik wisata dan kuliner Jawa Timur dengan perbandingan baseline leksikal (TF-IDF/BM25) dan pendekatan modern (multilingual embeddings).
+Pencarian destinasi dan kuliner Jawa Timur dengan korpus Bahasa Indonesia dan Inggris.
+Membandingkan baseline leksikal (BM25) dengan multilingual embedding (dense) dan hybrid (RRF).
 
-## Struktur Folder
-- `data/raw/`: data korpus mentah format JSON (`sample_jatim.json` + tambahan korpus Tahap B)
-- `data/processed/`: data bersih siap proses (output Tahap B)
-- `scripts/`: skrip pembuatan sampel (`sample_data.py`) dan validasi skema (`validate_corpus.py`)
-- `src/`: modul praproses, indexing, retrieval, dan evaluasi (Tahap B–D)
+## Struktur
+| Path | Isi |
+|---|---|
+| `data/raw/` | Korpus mentah |
+| `data/clean/corpus_clean.json` | Korpus bersih (hasil `src/preprocess.py`) |
+| `data/entity_groups.json` | Pengelompokan dok sepasang ID-EN (untuk evaluasi) |
+| `src/preprocess.py` | Normalisasi, validasi, analyzer leksikal |
+| `src/eksplorasi_korpus.py` | Eksplorasi: statistik, frekuensi term, kualitas data |
+| `src/bm25_baseline.py`, `src/run_baseline.py` | Baseline BM25 end-to-end |
+| `src/dense_retrieval.py` | Dense + hybrid (jalankan di Colab) |
+| `src/evaluate.py` | P@k, Recall@k, MRR, MAP, nDCG |
+| `docs/arsitektur.md` | Pemilihan metode + diagram indexing & query pipeline |
+| `docs/rencana_evaluasi.md` | Kueri uji, relevance judgement, metrik, protokol |
+| `eval/queries.csv`, `eval/qrels.csv` | Kueri uji dan relevance judgement |
+| `reports/` | Laporan eksplorasi dan hasil baseline |
 
-## Standar Skema Korpus (Wajib untuk Tahap B)
-Setiap dokumen JSON di `data/raw/` wajib memiliki 9 field berikut:
-- `doc_id`: ID unik dokumen (contoh: `JATIM_001`)
-- `title`: judul objek wisata atau kuliner
-- `category`: `wisata` atau `kuliner`
-- `region`: kabupaten/kota di Jawa Timur
-- `lang`: `id` atau `en`
-- `text`: deskripsi konten dokumen
-- `source_name`: nama sumber terbuka/berizin
-- `source_url`: tautan sumber asli
-- `license_or_access`: keterangan lisensi atau status akses
+## Cara menjalankan (dari root repo)
+```bash
+pip install -r requirements.txt
+PYTHONPATH=src python src/preprocess.py
+PYTHONPATH=src python src/eksplorasi_korpus.py
+PYTHONPATH=src python src/run_baseline.py
+PYTHONPATH=src python src/dense_retrieval.py   # butuh internet untuk unduh model
+```
 
-## Cara Menjalankan Skrip Tahap A
-1. Generate sampel awal: `python scripts/sample_data.py`
-2. Validasi seluruh file JSON di `data/raw/`: `python scripts/validate_corpus.py`
+## Status
+- [x] Minggu 2: eksplorasi, korpus bersih, arsitektur, rencana evaluasi
+- [x] Minggu 3: baseline BM25 berjalan (sampel 12 dokumen)
+- [ ] Perluasan korpus (target >= 100 dokumen, pasangan ID-EN)
+- [ ] Dense retrieval + hybrid dijalankan, perbandingan lengkap

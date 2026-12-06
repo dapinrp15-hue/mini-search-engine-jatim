@@ -1,6 +1,7 @@
-requests
-beautifulsoup4
+numpy
 pandas
 scikit-learn
-sentence-transformers
-numpy
+matplotlib
+PySastrawi            # stemmer Bahasa Indonesia (opsional)
+sentence-transformers # Minggu 3, dense retrieval
+faiss-cpu             # indeks vektor (untuk korpus lebih besar)

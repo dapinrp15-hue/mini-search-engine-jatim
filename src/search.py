@@ -1,31 +1,44 @@
 import argparse
+import json
 import time
 from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
 
-from src.dense_index import DenseIndex
+from src.dense_index import DEFAULT_MODEL, DenseIndex
 from src.lexical_index import BM25Index, TfidfIndex
-from src.retrieval_utils import doc_text, load_docs, preprocess
+from src.retrieval_utils import doc_text, preprocess
 
-INDEX_DIR = Path ("data/index")
+CLEAN_CORPUS = Path("data/clean/corpus_clean.json")
+RAW_CORPUS = Path("data/raw/sample_jatim.json")
+INDEX_DIR = Path("data/index")
 _state: dict = {}
+
+
+def _load_corpus() -> list[dict]:
+    path = CLEAN_CORPUS if CLEAN_CORPUS.exists() else RAW_CORPUS
+    with open(path, "r", encoding="utf-8") as f:
+        return json.load(f)
+
 
 def _get_state() -> dict:
     if not _state:
-        docs = load_docs()
+        docs = _load_corpus()
         ids = [d["doc_id"] for d in docs]
         texts = [doc_text(d) for d in docs]
-        bm25 = BM25Index(k1=1.5, b=0.75).fit(ids,[preprocess(t) for t in texts])
+        bm25 = BM25Index(k1=1.5, b=0.75).fit(ids, [preprocess(t) for t in texts])
         tfidf = TfidfIndex().fit(texts)
         _state.update(docs=docs, ids=ids, texts=texts, bm25=bm25, tfidf=tfidf, dense=None)
     return _state
 
-def _get_dense() -> DenseIndex:
+
+def _get_dense(model_name: str = DEFAULT_MODEL) -> DenseIndex:
     s = _get_state()
-    if s["dense"] is None:
-        s["dense"] = DenseIndex.load_or_build(s["ids"], s["texts"], INDEX_DIR)
+    if s["dense"] is None or s["dense"].model_name != model_name:
+        s["dense"] = DenseIndex.load_or_build(
+            s["ids"], s["texts"], INDEX_DIR, model_name=model_name
+        )
     return s["dense"]
 
 
@@ -33,59 +46,110 @@ def rrf(rank_lists: list[list[int]], k: int = 60) -> dict[int, float]:
     fused = defaultdict(float)
     for rl in rank_lists:
         for r, i in enumerate(rl, 1):
-            fused[i] += 1 / (k + r)
+            fused[i] += 1.0 / (k + r)
     return fused
 
-def get_scores(query: str, mode: str) -> np.ndarray:
+
+def get_scores(
+    query: str, mode: str = "bm25", model_name: str = DEFAULT_MODEL
+) -> np.ndarray:
     s = _get_state()
     if mode == "bm25":
         return s["bm25"].score(preprocess(query))
     if mode == "tfidf":
         return s["tfidf"].score(query)
     if mode == "dense":
-        return _get_dense().score(query)
+        return _get_dense(model_name).score(query)
     if mode == "hybrid":
         r1 = np.argsort(-s["bm25"].score(preprocess(query))).tolist()
-        r2 = np.argsort(-_get_dense().score(query)).tolist()
+        r2 = np.argsort(-_get_dense(model_name).score(query)).tolist()
         fused = rrf([r1, r2])
         out = np.zeros(len(s["ids"]))
         for i, v in fused.items():
             out[i] = v
         return out
-    raise ValueError(f"mode tidak dikenal: {mode}")
+    raise ValueError(f"Mode tidak dikenal: {mode}")
+
+
+def search_documents(
+    query: str,
+    mode: str = "bm25",
+    k: int = 5,
+    lang: str | None = None,
+    category: str | None = None,
+    model_name: str = DEFAULT_MODEL,
+) -> list[dict]:
+    s = _get_state()
+    docs = s["docs"]
+    scores = get_scores(query, mode=mode, model_name=model_name)
+    order = np.argsort(-scores)
+    results = []
+    for idx in order:
+        i = int(idx)
+        sc = float(scores[i])
+        if mode in ("bm25", "tfidf") and sc <= 0:
+            continue
+        d = docs[i]
+        if lang and d.get("lang") != lang:
+            continue
+        if category and d.get("category") != category:
+            continue
+        results.append({
+            "rank": len(results) + 1,
+            "doc_id": d["doc_id"],
+            "title": d["title"],
+            "lang": d["lang"],
+            "category": d["category"],
+            "region": d["region"],
+            "score": sc,
+            "source_name": d.get("source_name", ""),
+            "source_url": d.get("source_url", ""),
+            "snippet": d["text"][:180] + ("..." if len(d["text"]) > 180 else ""),
+        })
+        if len(results) >= k:
+            break
+    return results
+
 
 def search_with_scores(query: str, mode: str = "bm25", k: int = 5):
-    scores = get_scores(query, mode)
-    top = np.argsort(-scores)[:k]
-    if mode in ("bm25", "tfidf"):
-        top = [i for i in top if scores[i] > 0]
-    return [(int(i), float(scores[i])) for i in top]
+    docs = _get_state()["docs"]
+    id_to_idx = {d["doc_id"]: idx for idx, d in enumerate(docs)}
+    items = search_documents(query, mode=mode, k=k)
+    return [(id_to_idx[item["doc_id"]], item["score"]) for item in items]
+
 
 def search(query: str, mode: str = "bm25", k: int = 5) -> list[str]:
-    """Antarmuka untuk Tahap D: kembalikan daftar doc_id berurutan."""
-    ids = _get_state()["ids"]
-    return [ids[i] for i, _ in search_with_scores(query, mode, k)]
+    return [item["doc_id"] for item in search_documents(query, mode=mode, k=k)]
+
 
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("query")
+    ap = argparse.ArgumentParser(description="Pencarian wisata & kuliner Jawa Timur")
+    ap.add_argument("query", help="Kueri pencarian (ID atau EN)")
     ap.add_argument("--mode", default="bm25", choices=["bm25", "tfidf", "dense", "hybrid"])
     ap.add_argument("--k", type=int, default=5)
+    ap.add_argument("--lang", default=None, choices=["id", "en"])
+    ap.add_argument("--category", default=None, choices=["wisata", "kuliner"])
     args = ap.parse_args()
 
-    docs = _get_state()["docs"]
     if args.mode in ("dense", "hybrid"):
         _get_dense()
-    t = time.perf_counter()
-    results = search_with_scores(args.query, args.mode, args.k)
-    ms = (time.perf_counter() - t) * 1000
+    t0 = time.perf_counter()
+    results = search_documents(
+        args.query, mode=args.mode, k=args.k, lang=args.lang, category=args.category
+    )
+    elapsed_ms = (time.perf_counter() - t0) * 1000
 
-    print(f'\nKueri: "{args.query}" | mode={args.mode} | {ms:.1f} ms')
+    print(f'\nKueri: "{args.query}" | mode={args.mode} | {elapsed_ms:.1f} ms')
     if not results:
-        print(" (tidak ada dokumen yang cocok)")
-    for rank, (i, sc) in enumerate(results, 1):
-        d = docs[i]
-        print(f"{rank}. [{d['doc_id']}] {d['title']} ({d['lang']}, {d['category']}, {d['region']}) skor={sc:.4f}")
+        print("  (tidak ada dokumen yang cocok)")
+        return
+    for r in results:
+        print(
+            f"{r['rank']}. [{r['doc_id']}] {r['title']} "
+            f"({r['lang']}, {r['category']}, {r['region']}) skor={r['score']:.4f} | "
+            f"Sumber: {r['source_name']} ({r['source_url']})"
+        )
+
 
 if __name__ == "__main__":
     main()

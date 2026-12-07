@@ -1,0 +1,704 @@
+[
+  {
+    "mode": "bm25",
+    "k": 5,
+    "num_queries": 20,
+    "p_at_k": 0.16,
+    "recall_at_k": 0.4,
+    "map_at_k": 0.3833,
+    "mrr_at_k": 0.5,
+    "ndcg_at_k": 0.4616,
+    "avg_latency_ms": 4.3,
+    "peak_memory_mb": 0.32,
+    "error_cases": [
+      {
+        "query_id": "Q11",
+        "query": "gunung tertinggi pulau jawa pendakian",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_007"
+        ],
+        "expected_relevant": [
+          "JATIM_013",
+          "JATIM_014"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q12",
+        "query": "highest mountain java island hiking",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_006",
+          "JATIM_002",
+          "JATIM_005",
+          "JATIM_004"
+        ],
+        "expected_relevant": [
+          "JATIM_014",
+          "JATIM_013"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q13",
+        "query": "air terjun tirai lumajang malang",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_012"
+        ],
+        "expected_relevant": [
+          "JATIM_015",
+          "JATIM_016"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q14",
+        "query": "curtain waterfall lumajang east java",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_006",
+          "JATIM_002",
+          "JATIM_004",
+          "JATIM_005",
+          "JATIM_008"
+        ],
+        "expected_relevant": [
+          "JATIM_016",
+          "JATIM_015"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q15",
+        "query": "pantai ombak besar berselancar banyuwangi",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_003"
+        ],
+        "expected_relevant": [
+          "JATIM_021",
+          "JATIM_022"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q16",
+        "query": "surfing big waves alas purwo banyuwangi",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_003"
+        ],
+        "expected_relevant": [
+          "JATIM_022",
+          "JATIM_021"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q17",
+        "query": "danau pegunungan lereng gunung lawu magetan",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_003"
+        ],
+        "expected_relevant": [
+          "JATIM_027",
+          "JATIM_028"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q18",
+        "query": "situs sejarah kerajaan majapahit trowulan",
+        "lang": "id",
+        "ranked_ids": [],
+        "expected_relevant": [
+          "JATIM_037",
+          "JATIM_038"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q19",
+        "query": "nasi sayuran sambal kacang pedas banyuwangi",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_009",
+          "JATIM_003"
+        ],
+        "expected_relevant": [
+          "JATIM_073",
+          "JATIM_074"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q20",
+        "query": "fried duck young mango sambal bangkalan",
+        "lang": "en",
+        "ranked_ids": [],
+        "expected_relevant": [
+          "JATIM_078",
+          "JATIM_077"
+        ],
+        "ndcg": 0.0
+      }
+    ]
+  },
+  {
+    "mode": "tfidf",
+    "k": 5,
+    "num_queries": 20,
+    "p_at_k": 0.16,
+    "recall_at_k": 0.4,
+    "map_at_k": 0.3833,
+    "mrr_at_k": 0.5,
+    "ndcg_at_k": 0.4616,
+    "avg_latency_ms": 2.77,
+    "peak_memory_mb": 0.02,
+    "error_cases": [
+      {
+        "query_id": "Q11",
+        "query": "gunung tertinggi pulau jawa pendakian",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_007"
+        ],
+        "expected_relevant": [
+          "JATIM_013",
+          "JATIM_014"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q12",
+        "query": "highest mountain java island hiking",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_006",
+          "JATIM_005",
+          "JATIM_002",
+          "JATIM_004"
+        ],
+        "expected_relevant": [
+          "JATIM_014",
+          "JATIM_013"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q13",
+        "query": "air terjun tirai lumajang malang",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_012"
+        ],
+        "expected_relevant": [
+          "JATIM_015",
+          "JATIM_016"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q14",
+        "query": "curtain waterfall lumajang east java",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_006",
+          "JATIM_002",
+          "JATIM_004",
+          "JATIM_005",
+          "JATIM_008"
+        ],
+        "expected_relevant": [
+          "JATIM_016",
+          "JATIM_015"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q15",
+        "query": "pantai ombak besar berselancar banyuwangi",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_003"
+        ],
+        "expected_relevant": [
+          "JATIM_021",
+          "JATIM_022"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q16",
+        "query": "surfing big waves alas purwo banyuwangi",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_003"
+        ],
+        "expected_relevant": [
+          "JATIM_022",
+          "JATIM_021"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q17",
+        "query": "danau pegunungan lereng gunung lawu magetan",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_003"
+        ],
+        "expected_relevant": [
+          "JATIM_027",
+          "JATIM_028"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q18",
+        "query": "situs sejarah kerajaan majapahit trowulan",
+        "lang": "id",
+        "ranked_ids": [],
+        "expected_relevant": [
+          "JATIM_037",
+          "JATIM_038"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q19",
+        "query": "nasi sayuran sambal kacang pedas banyuwangi",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_009",
+          "JATIM_003"
+        ],
+        "expected_relevant": [
+          "JATIM_073",
+          "JATIM_074"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q20",
+        "query": "fried duck young mango sambal bangkalan",
+        "lang": "en",
+        "ranked_ids": [],
+        "expected_relevant": [
+          "JATIM_078",
+          "JATIM_077"
+        ],
+        "ndcg": 0.0
+      }
+    ]
+  },
+  {
+    "mode": "dense",
+    "k": 5,
+    "num_queries": 20,
+    "p_at_k": 0.16,
+    "recall_at_k": 0.4,
+    "map_at_k": 0.3383,
+    "mrr_at_k": 0.4017,
+    "ndcg_at_k": 0.3911,
+    "avg_latency_ms": 52.75,
+    "peak_memory_mb": 0.07,
+    "error_cases": [
+      {
+        "query_id": "Q05",
+        "query": "savana banteng situbondo",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_010",
+          "JATIM_012",
+          "JATIM_009",
+          "JATIM_011",
+          "JATIM_005"
+        ],
+        "expected_relevant": [
+          "JATIM_005",
+          "JATIM_006"
+        ],
+        "ndcg": 0.3196
+      },
+      {
+        "query_id": "Q06",
+        "query": "boiled beef snout petis sauce",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_008",
+          "JATIM_007",
+          "JATIM_010",
+          "JATIM_012",
+          "JATIM_011"
+        ],
+        "expected_relevant": [
+          "JATIM_010",
+          "JATIM_009"
+        ],
+        "ndcg": 0.4131
+      },
+      {
+        "query_id": "Q11",
+        "query": "gunung tertinggi pulau jawa pendakian",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_002",
+          "JATIM_001",
+          "JATIM_004",
+          "JATIM_003",
+          "JATIM_005"
+        ],
+        "expected_relevant": [
+          "JATIM_013",
+          "JATIM_014"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q12",
+        "query": "highest mountain java island hiking",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_002",
+          "JATIM_001",
+          "JATIM_006",
+          "JATIM_004",
+          "JATIM_005"
+        ],
+        "expected_relevant": [
+          "JATIM_014",
+          "JATIM_013"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q13",
+        "query": "air terjun tirai lumajang malang",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_003",
+          "JATIM_004",
+          "JATIM_001",
+          "JATIM_010",
+          "JATIM_011"
+        ],
+        "expected_relevant": [
+          "JATIM_015",
+          "JATIM_016"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q14",
+        "query": "curtain waterfall lumajang east java",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_003",
+          "JATIM_004",
+          "JATIM_001",
+          "JATIM_002",
+          "JATIM_009"
+        ],
+        "expected_relevant": [
+          "JATIM_016",
+          "JATIM_015"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q15",
+        "query": "pantai ombak besar berselancar banyuwangi",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_003",
+          "JATIM_002",
+          "JATIM_012",
+          "JATIM_010"
+        ],
+        "expected_relevant": [
+          "JATIM_021",
+          "JATIM_022"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q16",
+        "query": "surfing big waves alas purwo banyuwangi",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_010",
+          "JATIM_009",
+          "JATIM_001",
+          "JATIM_012",
+          "JATIM_003"
+        ],
+        "expected_relevant": [
+          "JATIM_022",
+          "JATIM_021"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q17",
+        "query": "danau pegunungan lereng gunung lawu magetan",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_003",
+          "JATIM_002",
+          "JATIM_004",
+          "JATIM_006"
+        ],
+        "expected_relevant": [
+          "JATIM_027",
+          "JATIM_028"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q18",
+        "query": "situs sejarah kerajaan majapahit trowulan",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_011",
+          "JATIM_002",
+          "JATIM_005",
+          "JATIM_003"
+        ],
+        "expected_relevant": [
+          "JATIM_037",
+          "JATIM_038"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q19",
+        "query": "nasi sayuran sambal kacang pedas banyuwangi",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_009",
+          "JATIM_010",
+          "JATIM_011",
+          "JATIM_012",
+          "JATIM_007"
+        ],
+        "expected_relevant": [
+          "JATIM_073",
+          "JATIM_074"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q20",
+        "query": "fried duck young mango sambal bangkalan",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_011",
+          "JATIM_012",
+          "JATIM_009",
+          "JATIM_010",
+          "JATIM_007"
+        ],
+        "expected_relevant": [
+          "JATIM_078",
+          "JATIM_077"
+        ],
+        "ndcg": 0.0
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "k": 5,
+    "num_queries": 20,
+    "p_at_k": 0.18,
+    "recall_at_k": 0.45,
+    "map_at_k": 0.4083,
+    "mrr_at_k": 0.475,
+    "ndcg_at_k": 0.461,
+    "avg_latency_ms": 54.22,
+    "peak_memory_mb": 0.06,
+    "error_cases": [
+      {
+        "query_id": "Q11",
+        "query": "gunung tertinggi pulau jawa pendakian",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_002",
+          "JATIM_003",
+          "JATIM_004",
+          "JATIM_005"
+        ],
+        "expected_relevant": [
+          "JATIM_013",
+          "JATIM_014"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q12",
+        "query": "highest mountain java island hiking",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_002",
+          "JATIM_006",
+          "JATIM_001",
+          "JATIM_005",
+          "JATIM_004"
+        ],
+        "expected_relevant": [
+          "JATIM_014",
+          "JATIM_013"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q13",
+        "query": "air terjun tirai lumajang malang",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_003",
+          "JATIM_001",
+          "JATIM_012",
+          "JATIM_004",
+          "JATIM_002"
+        ],
+        "expected_relevant": [
+          "JATIM_015",
+          "JATIM_016"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q14",
+        "query": "curtain waterfall lumajang east java",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_004",
+          "JATIM_002",
+          "JATIM_006",
+          "JATIM_003",
+          "JATIM_001"
+        ],
+        "expected_relevant": [
+          "JATIM_016",
+          "JATIM_015"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q15",
+        "query": "pantai ombak besar berselancar banyuwangi",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_003",
+          "JATIM_002",
+          "JATIM_006",
+          "JATIM_004"
+        ],
+        "expected_relevant": [
+          "JATIM_021",
+          "JATIM_022"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q16",
+        "query": "surfing big waves alas purwo banyuwangi",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_003",
+          "JATIM_002",
+          "JATIM_010",
+          "JATIM_009"
+        ],
+        "expected_relevant": [
+          "JATIM_022",
+          "JATIM_021"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q17",
+        "query": "danau pegunungan lereng gunung lawu magetan",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_003",
+          "JATIM_002",
+          "JATIM_004",
+          "JATIM_005"
+        ],
+        "expected_relevant": [
+          "JATIM_027",
+          "JATIM_028"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q18",
+        "query": "situs sejarah kerajaan majapahit trowulan",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_002",
+          "JATIM_003",
+          "JATIM_005",
+          "JATIM_011"
+        ],
+        "expected_relevant": [
+          "JATIM_037",
+          "JATIM_038"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q19",
+        "query": "nasi sayuran sambal kacang pedas banyuwangi",
+        "lang": "id",
+        "ranked_ids": [
+          "JATIM_009",
+          "JATIM_003",
+          "JATIM_010",
+          "JATIM_007",
+          "JATIM_002"
+        ],
+        "expected_relevant": [
+          "JATIM_073",
+          "JATIM_074"
+        ],
+        "ndcg": 0.0
+      },
+      {
+        "query_id": "Q20",
+        "query": "fried duck young mango sambal bangkalan",
+        "lang": "en",
+        "ranked_ids": [
+          "JATIM_001",
+          "JATIM_003",
+          "JATIM_011",
+          "JATIM_009",
+          "JATIM_007"
+        ],
+        "expected_relevant": [
+          "JATIM_078",
+          "JATIM_077"
+        ],
+        "ndcg": 0.0
+      }
+    ]
+  }
+]

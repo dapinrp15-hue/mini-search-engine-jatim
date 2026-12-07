@@ -4,28 +4,28 @@
 
 | Lang | Wisata | Kuliner | Total | Rata-rata token (setelah stopword) |
 |---|---|---|---|---|
-| id | 3 | 4 | 7 | 21.6 |
-| en | 3 | 2 | 5 | 21.4 |
+| id | 946 | 137 | 1083 | 62.8 |
+| en | 277 | 31 | 308 | 43.0 |
 
-Panjang teks: min 24, maks 30, rata-rata 26.2 kata.
+Panjang teks: min 10, maks 120, rata-rata 72.0 kata.
 
 ## 2. Frekuensi term (top 12 per bahasa)
 
-**id** (vocab=112, token=151): khas(5), sapi(4), bromo(3), taman(3), nasional(3), kawah(3), cingur(3), soto(3), lamongan(3), bakso(3), malang(3), gunung(2)
+**id** (vocab=10504, token=68064): jawa(1034), timur(809), kabupaten(716), indonesia(601), museum(561), gunung(539), pulau(531), madura(506), prasasti(441), candi(426), kota(416), pantai(412)
 
-**en** (vocab=87, token=107): east(4), java(4), beef(3), mount(2), bromo(2), ijen(2), crater(2), baluran(2), national(2), park(2), rawon(2), soup(2)
+**en** (vocab=4042, token=13238): java(232), indonesian(216), east(192), indonesia(182), regency(110), located(98), born(97), island(93), madura(84), he(77), javanese(75), surabaya(73)
 
-Hapax legomena (term muncul 1x): id=87 (78% dari vocab), en=72 (83% dari vocab)
+Hapax legomena (term muncul 1x): id=4902 (47% dari vocab), en=2183 (54% dari vocab)
 
 ## 3. Tumpang-tindih kosakata ID-EN (kunci cross-lingual leksikal)
 
-Term yang sama di kedua bahasa (17): africa, baluran, banteng, bekol, blue, bromo, cingur, ijen, java, keluak, little, petis, rawon, rujak, situbondo, surabaya, tengger
+Term yang sama di kedua bahasa (1264): 0, 00, 000, 05, 088, 09, 093, 1, 10, 100, 1000, 105, 11, 111, 112, 118, 1197, 12, 120, 124, 1248, 125, 1268, 1289, 1292, 1293, 1298, 13, 130, 1343, 1350, 1351, 1359, 136, 1376, 1389, 1390, 14, 1478, 1487, 15, 150, 1500, 156, 16, 1649, 1680, 17, 170, 1718, 1745, 1746, 18, 1800, 1862, 1885, 1886, 1890, 1896, 1897, 19, 1901, 1904, 1911, 1918, 1925, 1926, 1928, 1930, 1932, 1933, 1934, 1937, 1939, 1942, 1944, 1945, 1946, 1947, 1948, 1951, 1955, 1957, 1959, 1960, 1961, 1962, 1964, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2, 20, 200, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 21, 22, 225, 23, 233, 24, 240, 25, 250, 251, 26, 269, 27, 28, 29, 3, 30, 300, 31, 310, 32, 37, 372, 38, 39, 4, 40, 400, 41, 410, 43, 430, 438, 440, 45, 48, 49, 5, 50, 500, 51, 54, 563, 6, 60, 600, 62, 63, 67, 676, 7, 70, 75, 760, 8, 800, 809, 81, 82, 831, 84, 85, 850, 857, 859, 877, 89, 9, 90, 900, 909, 91, 928, 935, 937, 965, 99, abbotti, abdul, abdullah, abdurrahman, abj, abjad, abo, abon, aboubakar, abu, achmad, ad, ade, adelmund, adipati, aditama, aditya, adjie, affairs, africa, agung, ahmad, air, airlangga, airport, aji, akbar, aksara, al, alain, alan, alas, albar, ali, alkostar, allah, alun, ambeng, amien, ampel, ampelgading, ampo, amsterdam, anak, anang, anastasia, angkatan, angkut, anjuk, anti, anton, anusapati, anwar, api, apriansyah, april, arca, area, arem, arena, argapura, argopuro, ari, aria, arief, arifah, arifatul, arjuno, arosbaya, arsyad, art, artidjo, artis, arya, aryanto, asia, asmara, asti, asy, august, avalokitesvara, award, ayam, ayu, b, babat, back, badrodin, badut, bagus, bajang, bajrajinaparamitapura, bakar, bakmi, balai, balap, bali, baluran, bambu, bandara, bandung, bangil, bangkalan, bank, banten, banteng, banyumas, banyuwangi, barong, batavia, batik, batok, batu, batuan, bawean, bay, bedali, beji, bekisar, bekol, besuki, betiri, bh, bhakti, bhre, bilateral, bin, bina, binatang, bindara, blambangan, bless, blitar, blue, boat, bola, bondowoso, bongkaran, border, borneo, bos, boy, bramasta, brandes, brantas, brem, bromo, brunei, bsm, buana, buddha, budi, buduran, bugis, bulusari, buntil, bupati, bus, busari, business, busiri, butak, buto, butulan, c, cacatua, cake, cakraningrat, campur, candi, canggu, carakan, carolina, cemara, cemoro, center, centre, championship, chandra, choiri, cinema, cingur, cirebon, citra, city, cm, coban, comedy, communication, community, conservation, contessa, cooking, corruption, cr, cungkup, cup, current, d, daha, dam, damais, dame, danau, darat, dau, daun, day, de, defender, demand, denny, department, depot, dermo, desa, dewa, dewan, dewi, dhur, diameter, diaspora, dissenting, djarum, djober, djohan, dodol, doko, donomulyo, douglas, dpr, dr, drop, dwi, dyah, e, e71, edi, education, edwin, effendi, emilia, era, es, escobar, ex, eyd, f, faber, fachruddin, fadilla, fajar, far, faris, fauna, fauzan, fauzi, fc, febri, federal, festival, film, final, fire, firly, firmansyah, five, flow, food, ft, full, future, g, gadjah, gajah, gallus, gamelan, gandrum, gandrung, gangsir, ganjar, gaplek, garuda, gas, gatot, gelora, gemblak, gempol, genteng, geopark, geothermal, gerri, getuk, ghu, gibran, gili, giliraja, giri, girindrawardhana, gisel, gisella, gladak, glidik, god, godfried, godhog, gombloh, gon, goreng, gosari, grand, gresik, group, growol, gua, gumul, gunawan, gunung, gusti, h, haiti, hakim, halim, hamzah, harmony, hasyim, hatta, hayam, he, heat, herbal, heritage, hermansyah, heryawan, het, hindu, his, historisch, horren, hotel, house, hur, hut, iata, ibnu, icao, icon, id, idol, idrus, ijen, ikan, im, imam, indah, india, indicus, indo, indonesia, indonesian, indra, industri, international, ipa, irian, irvan, ishak, isi, islam, islamic, island, ismet, isyana, iv, iyang, izzah, j, jabung, jago, jajaghu, jajan, jajawa, jakarta, jalan, jalesveva, jamal, jami, janggala, jati, jatim, java, javasche, jawa, jawi, jaya, jayakatwang, jayamahe, jazz, jembatan, jember, jina, johor, joko, jombang, junaidi, k, ka, kabupaten, kahuripan, kala, kaladi, kalimantan, kalteng, kamal, kambing, kang, kangayan, kangean, kangkung, kanjeng, karamian, karang, karapan, karya, kawi, kbs, kebun, kecamatan, kedaton, kediri, kedungsalam, keluak, kelud, kembang, kemenangan, kemenristekdikti, kemiren, kencur, kenduri, kenjeran, kepulauan, kereta, kerinci, kerrabh, kertabhumi, kertanegara, ketabang, ketapang, ketupat, khoirul, kholilurrahman, khusnul, kidal, kidul, kilometer, kingdom, klakah, km, km2, kolam, kombang, kong, korea, kota, kraton, kresna, kri, kristian, krupuk, kucing, kuda, kudus, kue, kumbolo, kurniawan, l, la, ladang, lagu, lalapan, lamongan, lampung, land, landscape, lanka, lapindo, laut, lava, lawang, lawas, lawu, leader, legian, leker, lele, lemongan, lemper, lentho, lesmana, lesmanawati, liem, liga, lima, line, little, lodeh, lombok, lontong, lor, lord, lowo, lukman, lumajang, lumping, lumpur, lurus, lvio, m, m2, ma, maatschappij, mada, madhur, madiun, madoera, madumongso, madura, mahaksobhya, mahameru, mahapatih, maharaja, mahfud, mahmodin, majapahit, malang, malaysia, man, mandagi, mandiri, manis, manjusri, mansoer, mansur, maria, martha, martin, mas, masakambing, masalembu, mashuda, masjid, massaid, master, matahari, mataram, material, maulana, mayor, md, mdrsm, mee, melasz, memorial, mendo, mendoan, meru, meter, mi, michael, mie, miles, minangkabau, minny, minto, mira, mn, model, modern, mofu, mohammad, mojokerto, monumen, mpu, mr, mud, muhamad, muhammad, muhammadiyah, muhardiyana, mui, mukti, mun, munsyi, museum, musik, muslim, muslimat, mutiara, myanmar, n, nagarakretagama, nagasari, nahdlatul, nasdem, nasi, nasional, natsir, natural, negara, negeri, netty, new, ng, ngadas, ngadisari, nganjuk, ngasem, ngawi, ngliman, ngliyep, night, nine, no, noer, non, nonggunong, noprihanis, notre, november, nta, nu, nugroho, nur, nusa, nusantara, nyai, oca, old, oncom, orah, orang, orem, osing, p, pa, pabean, pacitan, padang, paduraksa, pagerungan, pagu, pahlawan, paiton, pakis, pamekasan, pamelingan, panarukan, pandaan, pandan, panderman, pandji, panembahan, pangkaja, pani, panji, papua, pararaton, pare, pari, park, pasar, pasir, pasopati, pasuruan, patung, pdi, pecal, pecel, pegon, pegunungan, pemandangan, pemikiran, pemuda, penanggungan, penata, penataran, pencipta, penyanyi, penyet, people, per, perak, perdanakusuma, pergolakan, perkedel, persatuan, persepam, persesa, perssu, perwakilan, pesantren, petis, pitik, pkb, plaza, plengkung, plosoklaten, plumbangan, pohon, poltera, poncokusumo, pondok, ponorogo, pop, popular, porong, pot, poteran, ppp, pra, prabowo, prapanca, prasasti, prasetiyani, pratomo, presenter, prigen, pringebukan, probolinggo, professional, pronojiwo, pss, pu, public, puger, pulau, pulo, pulut, pura, purnama, purwo, purwodadi, putih, putra, putu, qischil, qur, r, raas, raden, raffles, rail, raja, rakai, rakyat, ramadhan, ramage, ranu, ranupani, rasmana, ratu, raung, rawon, raya, re, rebus, red, regent, regional, rekaman, related, relations, relief, rendra, reog, republik, residence, residentie, rifai, rimbi, ring, ringgit, rinjani, rismaharini, ritual, robert, rock, rossy, rujak, rumba, runner, rupiah, s, sa, said, saka, sakti, saleh, sam, samanhudi, samba, sambal, samiadji, sampang, sampoerna, sangguran, sangkapura, santa, saod, sap, sapeken, sapi, sapudi, satria, sawahan, sb, school, sebatang, sedudo, seeng, sega, segaran, selangor, selat, semarang, semen, semeru, semi, semilir, sempu, semut, senduro, senior, sepak, sepakbola, september, serang, serundeng, setia, setiadi, sewu, sidoarjo, sillah, simpang, sindok, singasari, singhasari, single, singosari, sir, sirry, siswanto, situbondo, slamet, sleman, slg, soedjarwoto, soedjoko, soekarno, soemarsono, soemoprawiro, soenarto, soerabaia, sonobudoyo, soto, south, soviet, space, spiritual, square, sri, st, staatsspoorwegen, staff, status, stedelijk, stone, stoomtram, store, stratovolcano, striker, stupa, subianto, sudirman, sukabumi, sukapura, sukma, sulphurea, sumatra, sumberawan, sumbermanjing, sumekar, sumenep, summit, sumoprawiro, sunan, sunarto, sunaryo, sunda, sup, super, sura, surabaya, surakarta, suramadu, surawana, suroboyo, surowono, suryowinoto, sutarman, syaifudin, syech, t, tabrani, tahu, talango, tamam, taman, tambak, tambakrejo, tamra, tanjung, tantular, tapai, tarub, tauge, technology, tee, tegal, tempong, temulawak, tenggara, tengger, terasi, teri, thailand, thomas, tidar, tiered, timur, tionghoa, tirtanegara, tiwul, tlanakan, tnbts, toba, token, tompe, top, total, toyomarto, tp, train, trenggalek, tri, trowulan, trunajaya, trunojoyo, tugu, tugurejo, tulungagung, tumenggung, tumpak, tumpang, tunjungan, turi, u, ubaidillah, ujungpangkah, ulama, ulek, umat, unesco, united, university, up, urap, using, usul, utama, v, varius, verrell, via, volcanic, volcano, von, wahib, wahid, wahyudi, wajik, wali, warok, wart, water, wates, watulimo, wawa, welirang, wendit, wengker, whiskey, whisnu, wide, widodo, wijaya, wijayalokanamottungga, wijayarajasa, wilis, wilwatikta, wimar, wing, wingko, wiraraja, witoelar, wongsojudo, wonogiri, wurare, wuruk, y, yan, yandi, yog, yogyakarta, york, young, yuli, yunus, yusuf, zaenal, zaini, zaki, zealand, zebu, zone, zoo
 
 Interpretasi: tumpang-tindih terbatas pada *named entity* (bromo, ijen, surabaya, rawon, cingur, petis, banteng...). Kata umum (matahari terbit vs sunrise, sup vs soup) TIDAK ber-overlap, inilah celah yang ditutup embedding multibahasa.
 
 ## 4. Kualitas data
 
-- Total 12 dokumen; entitas dengan pasangan ID+EN: 5; tanpa pasangan (hanya 1 bahasa): ['SOTO_LAMONGAN', 'BAKSO_MALANG']
+- Total 1391 dokumen; entitas dengan pasangan ID+EN: 211; tanpa pasangan (hanya 1 bahasa): 969
 - Seluruh sumber: ['English Wikipedia', 'Wikipedia Indonesia'] (satu jenis sumber -> bias gaya penulisan)
 - Duplikat doc_id/teks: 0; field kosong: 0; label bahasa konsisten dengan isi teks.
 - Dokumen JATIM_005 memuat frasa Inggris ('Little Africa in Java') -> code-mixing wajar, dipertahankan.
@@ -36,15 +36,22 @@ Interpretasi: tumpang-tindih terbatas pada *named entity* (bromo, ijen, surabaya
 
 | Dokumen | Pasangan teratas menurut TF-IDF | Rank pasangan benar | Cosine |
 |---|---|---|---|
-| JATIM_001 Gunung Bromo | Mount Bromo | 1 | 0.21 |
-| JATIM_002 Mount Bromo | Gunung Bromo | 1 | 0.21 |
-| JATIM_003 Kawah Ijen | Ijen Crater | 1 | 0.16 |
-| JATIM_004 Ijen Crater | Kawah Ijen | 1 | 0.16 |
-| JATIM_005 Taman Nasional Baluran | Baluran National Park | 1 | 0.34 |
-| JATIM_006 Baluran National Park | Taman Nasional Baluran | 1 | 0.34 |
-| JATIM_007 Rawon | Rawon Beef Soup | 1 | 0.16 |
-| JATIM_008 Rawon Beef Soup | Rawon | 1 | 0.16 |
-| JATIM_009 Rujak Cingur | Rujak Cingur Surabaya | 1 | 0.38 |
-| JATIM_010 Rujak Cingur Surabaya | Rujak Cingur | 1 | 0.38 |
+| JATIM_001 Gunung Bromo | Bromo Tengger Semeru National Park | 2 | 0.31 |
+| JATIM_002 Mount Bromo | Gunung Bromo | 1 | 0.23 |
+| JATIM_003 Kawah Ijen | Ijen Crater | 1 | 0.19 |
+| JATIM_004 Ijen Crater | Danau Kawah Ijen | 2 | 0.22 |
+| JATIM_005 Taman Nasional Baluran | Baluran National Park | 1 | 0.45 |
+| JATIM_006 Baluran National Park | Taman Nasional Baluran | 1 | 0.45 |
+| JATIM_007 Rawon | Rawon Beef Soup | 1 | 0.23 |
+| JATIM_008 Rawon Beef Soup | Rawon | 1 | 0.23 |
+| JATIM_009 Rujak Cingur | Rujak Cingur Surabaya | 1 | 0.43 |
+| JATIM_010 Rujak Cingur Surabaya | Rujak Cingur | 1 | 0.43 |
+| JATIM_0019 Air Terjun Tumpak Sewu | Tumpak Sewu Waterfall | 1 | 0.39 |
+| JATIM_0020 Tumpak Sewu Waterfall | Air Terjun Tumpak Sewu | 1 | 0.39 |
+| JATIM_0035 Jatim Park | Jawa Timur Park | 1 | 0.41 |
+| JATIM_0036 Jawa Timur Park | Jatim Park | 1 | 0.41 |
+| JATIM_0037 Candi Jabung | Pari Temple | 2 | 0.15 |
 
-Hit@1 lintas bahasa (TF-IDF): 10/10. Catatan: berhasil bila ada named entity bersama; akan gagal pada kueri/dokumen tanpa entitas bersama. Skor cosine rendah menunjukkan kemiripan hanya dari 1-3 term.
+(Tabel dibatasi 15 baris dari 422 pasangan.)
+
+Hit@1 lintas bahasa (TF-IDF): 373/422. Catatan: berhasil bila ada named entity bersama; akan gagal pada kueri/dokumen tanpa entitas bersama. Skor cosine rendah menunjukkan kemiripan hanya dari 1-3 term.

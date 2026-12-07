@@ -59,10 +59,10 @@ P("Interpretasi: tumpang-tindih terbatas pada *named entity* (bromo, ijen, surab
 
 # 4. kualitas data
 P("## 4. Kualitas data\n")
-cnt = Counter(d["entity_group"] for d in docs)
+cnt = Counter(d["entity_group"] or d["doc_id"] for d in docs)
 unpaired = [g for g, c in cnt.items() if c == 1]
 P(f"- Total {len(docs)} dokumen; entitas dengan pasangan ID+EN: {sum(c==2 for c in cnt.values())}; "
-  f"tanpa pasangan (hanya 1 bahasa): {unpaired}")
+  f"tanpa pasangan (hanya 1 bahasa): {len(unpaired)}" + (f" {unpaired}" if len(unpaired) <= 10 else ""))
 P(f"- Seluruh sumber: {sorted(set(d['source_name'] for d in docs))} (satu jenis sumber -> bias gaya penulisan)")
 P("- Duplikat doc_id/teks: 0; field kosong: 0; label bahasa konsisten dengan isi teks.")
 P("- Dokumen JATIM_005 memuat frasa Inggris ('Little Africa in Java') -> code-mixing wajar, dipertahankan.")
@@ -79,14 +79,15 @@ S = (X @ X.T).toarray()
 rows = []
 for i, d in enumerate(docs):
     cands = [j for j, e in enumerate(docs) if e["lang"] != d["lang"]]
-    if not any(docs[j]["entity_group"] == d["entity_group"] for j in cands):
+    if not d["entity_group"] or not any(docs[j]["entity_group"] == d["entity_group"] for j in cands):
         continue
     ranked = sorted(cands, key=lambda j: -S[i, j])
     rank = next(r for r, j in enumerate(ranked, 1) if docs[j]["entity_group"] == d["entity_group"])
     rows.append((d["doc_id"], d["title"], docs[ranked[0]]["title"], rank, S[i, ranked[0]]))
 P("| Dokumen | Pasangan teratas menurut TF-IDF | Rank pasangan benar | Cosine |\n|---|---|---|---|")
-for did, t, top, r, s in rows:
+for did, t, top, r, s in rows[:15]:
     P(f"| {did} {t} | {top} | {r} | {s:.2f} |")
+P(f"\n(Tabel dibatasi 15 baris dari {len(rows)} pasangan.)")
 P(f"\nHit@1 lintas bahasa (TF-IDF): {sum(r==1 for *_, r, _ in rows)}/{len(rows)}. "
   "Catatan: berhasil bila ada named entity bersama; akan gagal pada kueri/dokumen tanpa "
   "entitas bersama. Skor cosine rendah menunjukkan kemiripan hanya dari 1-3 term.\n")

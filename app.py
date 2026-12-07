@@ -7,16 +7,33 @@ st.set_page_config(page_title="Pencarian Wisata & Kuliner Jatim", layout="wide")
 st.title("Pencarian Wisata & Kuliner Jawa Timur (ID–EN)")
 st.caption("Bandingkan pencarian leksikal (BM25 / TF-IDF), Dense Embeddings, dan Hybrid RRF")
 
-query = st.text_input("Masukkan kueri (Bahasa Indonesia atau Inggris)", value="rawon surabaya")
+LANG_MAP = {
+    "Semua": None,
+    "Indonesia": "id",
+    "English": "en",
+}
+CAT_MAP = {
+    "Semua": None,
+    "Wisata": "wisata",
+    "Kuliner": "kuliner",
+}
+
+query = st.text_input(
+    "Masukkan kueri (Bahasa Indonesia atau Inggris)",
+    value="",
+    placeholder="Contoh: Gunung Semeru, Tumpak Sewu, rawon, atau Bebek Sinjay",
+    key="query_input",
+)
+
 col1, col2, col3, col4 = st.columns(4)
 with col1:
     mode = st.selectbox("Mode Retrieval", ["bm25", "tfidf", "dense", "hybrid"])
 with col2:
     top_k = st.slider("Top-K", min_value=1, max_value=10, value=5)
 with col3:
-    lang_filter = st.selectbox("Bahasa", ["semua", "id", "en"])
+    lang_filter = st.selectbox("Bahasa", ["Semua", "Indonesia", "English"])
 with col4:
-    cat_filter = st.selectbox("Kategori", ["semua", "wisata", "kuliner"])
+    cat_filter = st.selectbox("Kategori", ["Semua", "Wisata", "Kuliner"])
 
 if st.button("Cari", type="primary") or query.strip():
     if not query.strip():
@@ -27,11 +44,11 @@ if st.button("Cari", type="primary") or query.strip():
             query=query.strip(),
             mode=mode,
             k=top_k,
-            lang=None if lang_filter == "semua" else lang_filter,
-            category=None if cat_filter == "semua" else cat_filter,
+            lang=LANG_MAP[lang_filter],
+            category=CAT_MAP[cat_filter],
         )
         ms = (time.perf_counter() - t0) * 1000
-        st.info(f'Ditemukan {len(items)} hasil untuk **"{query}"** (`mode={mode}`, `{ms:.1f} ms`)')
+        st.info(f'Ditemukan {len(items)} hasil untuk **"{query.strip()}"** (`mode={mode}`, `{ms:.1f} ms`)')
 
         for item in items:
             with st.container(border=True):

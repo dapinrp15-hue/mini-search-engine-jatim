@@ -10,6 +10,7 @@ from src.dense_index import DEFAULT_MODEL, DenseIndex
 from src.lexical_index import BM25Index, TfidfIndex
 from src.retrieval_utils import doc_text, preprocess
 
+PROCESSED_CORPUS = Path("data/processed/corpus_processed.json")
 CLEAN_CORPUS = Path("data/clean/corpus_clean.json")
 RAW_CORPUS = Path("data/raw/sample_jatim.json")
 INDEX_DIR = Path("data/index")
@@ -17,9 +18,11 @@ _state: dict = {}
 
 
 def _load_corpus() -> list[dict]:
-    path = CLEAN_CORPUS if CLEAN_CORPUS.exists() else RAW_CORPUS
-    with open(path, "r", encoding="utf-8") as f:
-        return json.load(f)
+    for path in (PROCESSED_CORPUS, CLEAN_CORPUS, RAW_CORPUS):
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+    raise FileNotFoundError("Tidak ada file korpus yang ditemukan.")
 
 
 def _get_state() -> dict:

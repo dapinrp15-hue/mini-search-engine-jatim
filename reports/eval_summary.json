@@ -8,7 +8,7 @@
     "map_at_k": 0.3833,
     "mrr_at_k": 0.5,
     "ndcg_at_k": 0.4616,
-    "avg_latency_ms": 4.3,
+    "avg_latency_ms": 2.51,
     "peak_memory_mb": 0.32,
     "error_cases": [
       {
@@ -158,7 +158,7 @@
     "map_at_k": 0.3833,
     "mrr_at_k": 0.5,
     "ndcg_at_k": 0.4616,
-    "avg_latency_ms": 2.77,
+    "avg_latency_ms": 3.21,
     "peak_memory_mb": 0.02,
     "error_cases": [
       {
@@ -308,7 +308,7 @@
     "map_at_k": 0.3383,
     "mrr_at_k": 0.4017,
     "ndcg_at_k": 0.3911,
-    "avg_latency_ms": 52.75,
+    "avg_latency_ms": 45.83,
     "peak_memory_mb": 0.07,
     "error_cases": [
       {
@@ -526,7 +526,7 @@
     "map_at_k": 0.4083,
     "mrr_at_k": 0.475,
     "ndcg_at_k": 0.461,
-    "avg_latency_ms": 54.22,
+    "avg_latency_ms": 38.73,
     "peak_memory_mb": 0.06,
     "error_cases": [
       {

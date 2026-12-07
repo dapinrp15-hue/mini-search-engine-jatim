@@ -8,7 +8,7 @@ import numpy as np
 
 from src.dense_index import DEFAULT_MODEL, DenseIndex
 from src.lexical_index import BM25Index, TfidfIndex
-from src.retrieval_utils import doc_text, preprocess
+from src.retrieval_utils import doc_text, load_docs, preprocess, expand_query
 
 PROCESSED_CORPUS = Path("data/processed/corpus_processed.json")
 CLEAN_CORPUS = Path("data/clean/corpus_clean.json")
@@ -56,6 +56,7 @@ def rrf(rank_lists: list[list[int]], k: int = 60) -> dict[int, float]:
 def get_scores(
     query: str, mode: str = "bm25", model_name: str = DEFAULT_MODEL
 ) -> np.ndarray:
+    query = expand_query(query)
     s = _get_state()
     if mode == "bm25":
         return s["bm25"].score(preprocess(query))
@@ -64,7 +65,8 @@ def get_scores(
     if mode == "dense":
         return _get_dense(model_name).score(query)
     if mode == "hybrid":
-        r1 = np.argsort(-s["bm25"].score(preprocess(query))).tolist()
+        bm = s["bm25"].score(preprocess(query))
+        r1 = [int(i) for i in np.argsort (-bm) if bm[i] > 0]
         r2 = np.argsort(-_get_dense(model_name).score(query)).tolist()
         fused = rrf([r1, r2])
         out = np.zeros(len(s["ids"]))

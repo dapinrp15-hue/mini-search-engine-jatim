@@ -1,0 +1,122 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "pemandangan matahari terbit gunung bromo",
+    "lang": "id",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q02",
+    "query": "fenomena api biru kawah ijen banyuwangi",
+    "lang": "id",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q03",
+    "query": "air terjun tumpak sewu coban sewu lumajang malang",
+    "lang": "id",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q04",
+    "query": "pantai pasir putih selatan malang blitar",
+    "lang": "id",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q05",
+    "query": "savana taman nasional baluran situbondo",
+    "lang": "id",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q06",
+    "query": "peninggalan kerajaan majapahit candi gapura trowulan",
+    "lang": "id",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q07",
+    "query": "monumen tugu pahlawan sejarah surabaya",
+    "lang": "id",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q08",
+    "query": "museum wisata edukasi keluarga batu malang",
+    "lang": "id",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q09",
+    "query": "taman kota ruang terbuka hijau surabaya kediri",
+    "lang": "id",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q10",
+    "query": "rawon kuah hitam keluak surabaya jawa timur",
+    "lang": "id",
+    "category": "kuliner"
+  },
+  {
+    "query_id": "Q11",
+    "query": "rujak cingur bumbu petis khas surabaya",
+    "lang": "id",
+    "category": "kuliner"
+  },
+  {
+    "query_id": "Q12",
+    "query": "soto lamongan bubuk koya bakso malang",
+    "lang": "id",
+    "category": "kuliner"
+  },
+  {
+    "query_id": "Q13",
+    "query": "Mount Bromo sunrise Tengger caldera East Java",
+    "lang": "en",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q14",
+    "query": "Ijen Crater blue fire volcanic lake Banyuwangi",
+    "lang": "en",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q15",
+    "query": "Tumpak Sewu waterfall East Java",
+    "lang": "en",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q16",
+    "query": "historical monuments and museums in East Java",
+    "lang": "en",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q17",
+    "query": "national park wildlife savanna East Java",
+    "lang": "en",
+    "category": "wisata"
+  },
+  {
+    "query_id": "Q18",
+    "query": "Rawon East Javanese beef soup keluak",
+    "lang": "en",
+    "category": "kuliner"
+  },
+  {
+    "query_id": "Q19",
+    "query": "Rujak Cingur Surabaya petis shrimp paste",
+    "lang": "en",
+    "category": "kuliner"
+  },
+  {
+    "query_id": "Q20",
+    "query": "makanan tradisional khas jawa timur",
+    "lang": "id",
+    "category": "kuliner"
+  }
+]

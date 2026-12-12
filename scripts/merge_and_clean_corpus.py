@@ -32,11 +32,11 @@ def load_json_array(path: Path) -> list[dict]:
     return data
 
 
-def merge_and_clean(base_docs: list[dict], extra_docs: list[dict]) -> list[dict]:
-    merged: list[dict] = []
+def clean_corpus(docs: list[dict]) -> list[dict]:
+    cleaned: list[dict] = []
     seen: set[tuple[str, str]] = set()
 
-    for doc in base_docs + extra_docs:
+    for doc in docs:
         lang = clean_text(doc.get("lang", "")).lower()
         title = clean_text(doc.get("title", ""))
         dedup_key = (lang, title.lower())
@@ -48,7 +48,7 @@ def merge_and_clean(base_docs: list[dict], extra_docs: list[dict]) -> list[dict]
         index_text = clean_text(doc.get("index_text") or f"{title}. {text}")
 
         item = {
-            "doc_id": f"JATIM_{len(merged) + 1:03d}",
+            "doc_id": f"JATIM_{len(cleaned) + 1:03d}",
             "title": title,
             "category": clean_text(doc.get("category", "")).lower(),
             "region": clean_text(doc.get("region", "")),
@@ -60,9 +60,9 @@ def merge_and_clean(base_docs: list[dict], extra_docs: list[dict]) -> list[dict]
             "source_url": clean_text(doc.get("source_url", "")),
             "license_or_access": "CC BY-SA / Publik",
         }
-        merged.append(item)
+        cleaned.append(item)
 
-    return merged
+    return cleaned
 
 
 def validate_docs(docs: list[dict]) -> list[str]:
@@ -91,19 +91,21 @@ def validate_docs(docs: list[dict]) -> list[str]:
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Gabung & bersihkan korpus Jatim ke data/processed/")
-    parser.add_argument("--base", default="data/raw/sample_jatim.json", help="File JSON korpus awal")
+    parser = argparse.ArgumentParser(description="Bersihkan korpus Jatim ke data/processed/")
     parser.add_argument(
-        "--extra-records",
-        default="data/raw/jatim_extra_records.json",
-        help="File JSON tambahan korpus",
+        "--base",
+        default="data/clean/corpus_clean.json",
+        help="File JSON korpus bersih sumber",
     )
-    parser.add_argument("--out", default="data/processed/corpus_processed.json", help="Output JSON bersih")
+    parser.add_argument(
+        "--out",
+        default="data/processed/corpus_processed.json",
+        help="Output JSON terproses",
+    )
     args = parser.parse_args()
 
     base_docs = load_json_array(Path(args.base))
-    extra_docs = load_json_array(Path(args.extra_records))
-    cleaned = merge_and_clean(base_docs, extra_docs)
+    cleaned = clean_corpus(base_docs)
     errors = validate_docs(cleaned)
 
     print(f"Total dokumen bersih: {len(cleaned)}")

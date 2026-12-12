@@ -8,7 +8,7 @@ import numpy as np
 
 from src.dense_index import DEFAULT_MODEL, DenseIndex
 from src.lexical_index import BM25Index, TfidfIndex
-from src.retrieval_utils import doc_text, load_docs, preprocess, expand_query
+from src.retrieval_utils import doc_text, expand_query, preprocess
 
 PROCESSED_CORPUS = Path("data/processed/corpus_processed.json")
 CLEAN_CORPUS = Path("data/clean/corpus_clean.json")
@@ -54,22 +54,27 @@ def rrf(rank_lists: list[list[int]], k: int = 60) -> dict[int, float]:
 
 
 def get_scores(
-    query: str, mode: str = "bm25", model_name: str = DEFAULT_MODEL
+    query: str,
+    mode: str = "bm25",
+    model_name: str = DEFAULT_MODEL,
+    use_expansion: bool = False,
 ) -> np.ndarray:
-    query = expand_query(query)
+    q_proc = expand_query(query) if use_expansion else query
     s = _get_state()
     if mode == "bm25":
-        return s["bm25"].score(preprocess(query))
+        return s["bm25"].score(preprocess(q_proc))
     if mode == "tfidf":
-        return s["tfidf"].score(query)
+        return s["tfidf"].score(q_proc)
     if mode == "dense":
-        return _get_dense(model_name).score(query)
+        return _get_dense(model_name).score(q_proc)
     if mode == "hybrid":
-        bm = s["bm25"].score(preprocess(query))
-        r1 = [int(i) for i in np.argsort (-bm) if bm[i] > 0]
-        r2 = np.argsort(-_get_dense(model_name).score(query)).tolist()
-        fused = rrf([r1, r2])
-        out = np.zeros(len(s["ids"]))
+        bm = s["bm25"].score(preprocess(q_proc))
+        r1 = [int(i) for i in np.argsort(-bm) if bm[i] > 0]
+        dense_scores = _get_dense(model_name).score(q_proc)
+        r2 = [int(i) for i in np.argsort(-dense_scores)]
+        rank_lists = [rl for rl in (r1, r2) if rl]
+        fused = rrf(rank_lists) if rank_lists else {}
+        out = np.zeros(len(s["ids"]), dtype=np.float64)
         for i, v in fused.items():
             out[i] = v
         return out
@@ -83,10 +88,13 @@ def search_documents(
     lang: str | None = None,
     category: str | None = None,
     model_name: str = DEFAULT_MODEL,
+    use_expansion: bool = False,
 ) -> list[dict]:
     s = _get_state()
     docs = s["docs"]
-    scores = get_scores(query, mode=mode, model_name=model_name)
+    scores = get_scores(
+        query, mode=mode, model_name=model_name, use_expansion=use_expansion
+    )
     order = np.argsort(-scores)
     results = []
     for idx in order:
@@ -134,13 +142,19 @@ def main():
     ap.add_argument("--k", type=int, default=5)
     ap.add_argument("--lang", default=None, choices=["id", "en"])
     ap.add_argument("--category", default=None, choices=["wisata", "kuliner"])
+    ap.add_argument("--expand", action="store_true", help="Aktifkan query expansion lintas bahasa")
     args = ap.parse_args()
 
     if args.mode in ("dense", "hybrid"):
         _get_dense()
     t0 = time.perf_counter()
     results = search_documents(
-        args.query, mode=args.mode, k=args.k, lang=args.lang, category=args.category
+        args.query,
+        mode=args.mode,
+        k=args.k,
+        lang=args.lang,
+        category=args.category,
+        use_expansion=args.expand,
     )
     elapsed_ms = (time.perf_counter() - t0) * 1000
 

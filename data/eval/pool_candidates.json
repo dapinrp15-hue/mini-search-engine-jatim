@@ -1,0 +1,2202 @@
+{
+  "Q01": [
+    {
+      "doc_id": "JATIM_001",
+      "title": "Gunung Bromo",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 9.5,
+      "relevance": 2,
+      "snippet": "Gunung Bromo merupakan destinasi wisata alam ikonik di Jawa Timur yang terkenal dengan pemandangan matahari terbit dan hamparan lautan pasir di kawasan Taman Nasional Bromo Tengger Semeru."
+    },
+    {
+      "doc_id": "JATIM_0328",
+      "title": "Gunung Batok",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Gunung Batok adalah sebuah gunung kerucut bara tidak aktif yang terletak di Jawa Timur, Indonesia. Gunung ini memiliki ketinggian 2.440 meter di atas permukaan laut dan berada di Kecamatan Tosari yang merupakan batas ten"
+    },
+    {
+      "doc_id": "JATIM_0335",
+      "title": "Gunung Banyak",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Gunung Banyak adalah sebuah gunung yang berada di Songgokerto, Batu, Jawa Timur yang memiliki ketinggian sekitar 1.315 meter. Gunung Banyak dikenal sebagai tempat untuk melakukan olahraga paralayang. Dari atas Gunung Ban"
+    },
+    {
+      "doc_id": "JATIM_0336",
+      "title": "Gunung Dorowati",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Gunung Dorowati adalah sebuah gunung tidak aktif yang berada di Kecamatan Pujon, Kabupaten Malang, Provinsi Jawa Timur. Gunung ini terletak di antara tiga gunung besar yaitu Gunung Kelud, Gunung Kawi dan Gunung Argowayan"
+    },
+    {
+      "doc_id": "JATIM_0341",
+      "title": "Gunung di Jawa Timur",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Gunung di Jawa Timur adalah gunung-gunung yang terdapat di wilayah Jawa Timur. Jenis gunung di Jawa Timur berdasarkan keaktifan gunung dalam melakukan letusan gunung api, yaitu gunung berapi tidur dan gunung berapi aktif"
+    },
+    {
+      "doc_id": "JATIM_0357",
+      "title": "Gunung Kursi",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Gunung Kursi adalah sebuah gunung yang terletak di Jawa Timur, dekat dengan Gunung Bromo dan Semeru. Gunung Kursi memiliki ketinggian 2.581 meter di atas permukaan laut. Gunung ini merupakan salah satu bagian dari kalder"
+    },
+    {
+      "doc_id": "JATIM_0358",
+      "title": "Gunung Beser",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Gunung Beser adalah gunung berapi yang terletak di Kabupaten Temanggung, Jawa Tengah. Gunung ini memiliki ketinggian sekitar 2.092 meter di atas permukaan laut dan memiliki luas sekitar 4.000 hektar. Gunung Beser merupak"
+    },
+    {
+      "doc_id": "JATIM_0359",
+      "title": "Gunung Djadi",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Gunung Djadi merupakan sebuah gunung yang terletak di wilayah Kabupaten Banyuwangi, Jawa Timur. Gunung Djadi Diarsipkan 2023-08-10 di Wayback Machine memiliki ketinggian sekitar 1.150 meter di atas permukaan laut. Gunung"
+    },
+    {
+      "doc_id": "JATIM_0360",
+      "title": "Gunung Kepolo",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Gunung Kepolo adalah salah satu gunung yang terletak di Kabupaten Lumajang, Jawa Timur, Indonesia. Berdiri tegak dengan ketinggian sekitar 3.035 meter di atas permukaan laut, gunung ini menawarkan pemandangan alam yang m"
+    },
+    {
+      "doc_id": "JATIM_0370",
+      "title": "Gunung Semeru",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Gunung Semeru atau Gunung Meru adalah sebuah gunung berapi kerucut di Jawa Timur, Indonesia. Semeru merupakan gunung tertinggi di Pulau Jawa, dengan puncaknya Mahameru pada ketinggian 3.676 meter dari permukaan laut. Gun"
+    },
+    {
+      "doc_id": "JATIM_0381",
+      "title": "Gunung Widodaren",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Gunung Widodaren adalah sebuah gunung yang terletak di Jawa Timur, dekat dengan Gunung Bromo dan Semeru. Gunung Widodaren memiliki ketinggian 2.614 meter di atas permukaan laut. Gunung ini merupakan salah satu bagian dar"
+    },
+    {
+      "doc_id": "JATIM_0383",
+      "title": "Gunung Penanjakan",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Gunung Penanjakan atau bisa juga disebut Pananjakan adalah salah satu gunung yang terdapat di Taman Nasional Bromo Tengger Semeru, Pasuruan, Jawa Timur, Indonesia. Gunung Penanjakan lebih diidentikan dengan sebutan Penan"
+    }
+  ],
+  "Q02": [
+    {
+      "doc_id": "JATIM_003",
+      "title": "Kawah Ijen",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 10.5,
+      "relevance": 2,
+      "snippet": "Kawah Ijen adalah danau kawah asam berwarna hijau toska di perbatasan Banyuwangi dan Bondowoso yang terkenal dengan fenomena api biru atau blue fire pada dini hari."
+    },
+    {
+      "doc_id": "JATIM_0160",
+      "title": "Danau Kawah Ijen",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 10.5,
+      "relevance": 1,
+      "snippet": "Gunung Ijen adalah sebuah gunung berapi yang terletak di perbatasan Kabupaten Banyuwangi dan Kabupaten Bondowoso, Jawa Timur, Indonesia. Gunung ini memiliki ketinggian 2.386 mdpl. Gunung Ijen terakhir meletus pada 1999. "
+    },
+    {
+      "doc_id": "JATIM_0152",
+      "title": "Pantai Teluk Biru",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Pantai Teluk Biru atau Blue Bay adalah salah satu destinasi wisata yang berlokasi di Sengrong, Purworejo, Taman Nasional Alas Purwo, Kalipait, Muncar, Kabupaten Banyuwangi, Jawa Timur. Lokasinya cukup jauh dari pusat Kot"
+    },
+    {
+      "doc_id": "JATIM_0382",
+      "title": "Gunung Merapi (Jawa Timur)",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Gunung Merapi (2.799 meter dpl) adalah gunung api (istirahat) yang terletak di Jawa Timur, Indonesia. Posisinya berada di Kabupaten Banyuwangi dan merupakan salah satu gunung yang berada dalam kawasan Pegunungan Ijen. Pu"
+    },
+    {
+      "doc_id": "JATIM_004",
+      "title": "Ijen Crater",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 3.5,
+      "relevance": 2,
+      "snippet": "Ijen Crater in East Java features a turquoise acidic volcanic lake and is one of the few places in the world where visitors can witness electric blue flames at night."
+    },
+    {
+      "doc_id": "JATIM_0021",
+      "title": "Air Terjun Kapas Biru",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Air Terjun Kapas Biru atau Coban Kapas Biru merupakan air terjun yang terletak di Kecamatan Pronojiwo, Kabupaten Lumajang, Provinsi Jawa Timur.Objek wisata ini dibuka untuk umum sejak tahun 2015 dengan menawarkan tempat "
+    },
+    {
+      "doc_id": "JATIM_0079",
+      "title": "Pemandian Banyu Biru",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Pemandian Banyu Biru adalah sebuah tempat wisata renang alam yang terletak di desa Sumber Rejo kecamatan Winongan, Pasuruan. Tempat wisata ini memiliki 4 kolam renang. Dua di antaranya adalah kolam yang airnya dari sumbe"
+    },
+    {
+      "doc_id": "JATIM_0124",
+      "title": "Pantai Boom Banyuwangi",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Pantai Boom adalah sebuah pantai yang terletak di Kelurahan Kampung Mandar, Kecamatan Banyuwangi, Banyuwangi, Jawa Timur. Pantai ini dulunya merupakan pelabuhan. Saat ini aktivitas pelabuhan masih ada tetapi tidak terlal"
+    },
+    {
+      "doc_id": "JATIM_0161",
+      "title": "Blimbingsari, Blimbingsari, Banyuwangi",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Blimbingsari adalah sebuah nama Desa & Kecamatan di wilayah Kabupaten Banyuwangi, Provinsi Jawa Timur, Indonesia. Letaknya sekitar 17 kilometer ke arah selatan dari pusat kota Banyuwangi. Blimbingsari dulunya merupakan D"
+    },
+    {
+      "doc_id": "JATIM_0193",
+      "title": "Sumber Biru",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Sumber Biru adalah sebuah wisata alam yang ada di Desa Wonomerto, Kecamatan Wonosalam, Kabupaten Jombang, Jawa Timur. Wisata alam Sumber Biru berada di kawasan gunung Anjasmoro. Dinamakan Sumber Biru karena saat dulu dit"
+    },
+    {
+      "doc_id": "JATIM_0230",
+      "title": "Museum Kereta Api Bondowoso",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Museum Kereta Api Bondowoso (bahasa Inggris: Bondowoso Rail and Train Museum) adalah stasiun kereta api nonaktif yang sekarang dialihfungsikan sebagai museum sejarah perkeretaapian. Museum ini secara administratif terlet"
+    },
+    {
+      "doc_id": "JATIM_0572",
+      "title": "Jalur kereta api lintas Madura",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Jalur kereta api lintas Madura adalah jalur kereta api yang pernah melayani rute Pulau Madura. Jalur ini memiliki panjang 201 km dan sekarang termasuk dalam Daerah Operasi VIII Surabaya. Dahulu, jalur ini beroperasi di b"
+    }
+  ],
+  "Q03": [
+    {
+      "doc_id": "JATIM_0019",
+      "title": "Air Terjun Tumpak Sewu",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 15.5,
+      "relevance": 2,
+      "snippet": "Air Terjun Tumpak Sewu atau disebut juga Coban Sewu adalah air terjun yang terletak di perbatasan Kabupaten Lumajang dengan Kabupaten Malang, Provinsi Jawa Timur. Air terjun dengan ketinggian sekitar 120 meter memiliki v"
+    },
+    {
+      "doc_id": "JATIM_0023",
+      "title": "Air Terjun Coban Sriti",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 10.5,
+      "relevance": 1,
+      "snippet": "Air Terjun Coban Sriti atau Coban Wolu merupakan air terjun yang terletak di Kabupaten Lumajang, Provinsi Jawa Timur. Belum diketahui pasti total ketinggian air terjun ini tetapi diperkirakan tingginya sekitar 120 meter "
+    },
+    {
+      "doc_id": "JATIM_0123",
+      "title": "Air Terjun Coban Rondo",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 10.5,
+      "relevance": 1,
+      "snippet": "Air Terjun Coban Rondo merupakan air terjun yang terletak di Kecamatan Pujon, Kabupaten Malang, Jawa Timur. Air terjun ini mudah dijangkau oleh kendaraan umum. Akses yang paling mudah adalah dengan melalui jalan raya dar"
+    },
+    {
+      "doc_id": "JATIM_0020",
+      "title": "Tumpak Sewu Waterfall",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 9.5,
+      "relevance": 2,
+      "snippet": "Tumpak Sewu, also known as Coban Sewu, is a tiered waterfall that is located between the Pronojiwo District, Lumajang Regency, and the Ampelgading District, Malang Regency, in East Java, Indonesia. The waterfall is overs"
+    },
+    {
+      "doc_id": "JATIM_0021",
+      "title": "Air Terjun Kapas Biru",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 9.5,
+      "relevance": 1,
+      "snippet": "Air Terjun Kapas Biru atau Coban Kapas Biru merupakan air terjun yang terletak di Kecamatan Pronojiwo, Kabupaten Lumajang, Provinsi Jawa Timur.Objek wisata ini dibuka untuk umum sejak tahun 2015 dengan menawarkan tempat "
+    },
+    {
+      "doc_id": "JATIM_0022",
+      "title": "Air Terjun Kabut Pelangi",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 9.5,
+      "relevance": 1,
+      "snippet": "Air Terjun Kabut Pelangi atau Coban Kabut Pelangi adalah sebuah air terjun yang berada di Kabupaten Lumajang, Provinsi Jawa Timur. Dinamakan Kabut Pelangi karena di lokasi air terjun ini sering terlihat pelangi yang diak"
+    },
+    {
+      "doc_id": "JATIM_0114",
+      "title": "Air Terjun Coban Rais",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 9.5,
+      "relevance": 1,
+      "snippet": "Air terjun Coban Rais merupakan air terjun yang berlokasi di Desa oro-oro Ombo, Kota Batu. Akses paling mudah menuju Coban Rais adalah melewati jalan raya menuju Batu Night Spectacular. Jalan menuju Coban Rais juga dilen"
+    },
+    {
+      "doc_id": "JATIM_0221",
+      "title": "Air Terjun Alam Kandung",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 7.5,
+      "relevance": 0,
+      "snippet": "Air Terjun Alam Kandung adalah air terjun yang terletak di Kabupaten Tulungagung, Jawa Timur. Air terjun ini memiliki tiga undak air terjun dengan air terjun utama setinggi sekitar 15 meter dan berada di kawasan hutan ja"
+    },
+    {
+      "doc_id": "JATIM_0013",
+      "title": "Air Terjun Seweru",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 0,
+      "snippet": "Air Terjun Seweru-Indonesia, merupakan pariwisata di Indonesia air terjun yang terletak di dusun Seweru desa Kare di wilayah perkebunan kopi Kandangan. Lokasinya berjarak 15 km ke timur dari kota Madiun dengan luas objek"
+    },
+    {
+      "doc_id": "JATIM_0016",
+      "title": "Air Terjun Roro Kuning",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 0,
+      "snippet": "Air Terjun Roro Kuning-Indonesia adalah air terjun yang berada sekitar 27-30 km selatan Kota Nganjuk, di ketinggian 600 m dpl dan memiliki tinggi antara 10-15 m. Air terjun ini mengalir dari tiga sumber di sekitar Gunung"
+    },
+    {
+      "doc_id": "JATIM_0017",
+      "title": "Air Terjun Tirto Kemanten",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 0,
+      "snippet": "Air terjun Tirto Kemanten atau lebih dikenal dengan nama Air terjun Wonorejo berdasarkan nama dusunnya, merupakan salah satu kawasan wisata yang berlokasi di Dusun Wonorejo, Kota Kalibaruwetan, Kalibaru, Banyuwangi. Air "
+    },
+    {
+      "doc_id": "JATIM_0018",
+      "title": "Air Terjun Dolo",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 0,
+      "snippet": "Air Terjun Dolo adalah salah satu tempat wisata air terjun yang terletak di Dusun Besuki, Desa Jugo, Kecamatan Mojo, Kabupaten Kediri, Jawa Timur. Air terjun ini berada di bagian timur lereng Gunung Wilis (2.850 m), yang"
+    }
+  ],
+  "Q04": [
+    {
+      "doc_id": "JATIM_0059",
+      "title": "Pantai Balekambang",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 7.5,
+      "relevance": 2,
+      "snippet": "Pantai Balekambang adalah sebuah pantai di pesisir selatan yang terletak di tepi Samudra Indonesia secara administratif masuk wilayah Dusun Sumber Jambe, Desa Srigonco, Kecamatan Bantur, Kabupaten Malang, Jawa Timur dan "
+    },
+    {
+      "doc_id": "JATIM_0097",
+      "title": "Pantai Sendiki",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 7.5,
+      "relevance": 2,
+      "snippet": "Pantai Sendiki-Indonesia merupakan pariwisata di Indonesia pantai yang berada di wilayah Tambakrejo, Sumbermanjing Wetan, Malang, Jawa Timur. Pantai ini bersebelahan dengan pantai Balekambang dan Pantai Sendang Biru. Pan"
+    },
+    {
+      "doc_id": "JATIM_0062",
+      "title": "Pantai Modangan",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Pantai Modangan adalah sebuah pantai di pesisir selatan Pulau Jawa secara administratif masuk daerah Dusun Kalitekuk, Desa Sumberoto, Kecamatan Donomulyo, yang merupakan pantai paling ujung selatan barat Kabupaten Malang"
+    },
+    {
+      "doc_id": "JATIM_0064",
+      "title": "Pantai Kondang Bandung",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Pantai Kondang Bandung adalah sebuah pantai di pesisir selatan yang terletak di Dusun Sumber Blimbing, Desa Purwodadi, Kecamatan Donomulyo, Kabupaten Malang, Jawa Timur. Dibutuhkan nyali yang tinggi untuk bisa menuju Kon"
+    },
+    {
+      "doc_id": "JATIM_0094",
+      "title": "Pantai Sipelot",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Pantai Sipelot adalah sebuah pantai di pesisir selatan Pulau Jawa yang terletak di tepi Samudera Indonesia secara administratif masuk wilayah Desa Pujiharjo, Kecamatan Tirtoyudo, Kabupaten Malang, Jawa Timur. Jika dari K"
+    },
+    {
+      "doc_id": "JATIM_0110",
+      "title": "Pantai Tambakrejo",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Pantai Tambakrejo merupakan sebuah pantai yang berada di Desa Tambakrejo, Kecamatan Wonotirto, Kabupaten Blitar, Jawa Timur. Pantai berpasir putih yang terletak kurang lebih 30 km sebelah selatan Kota Blitar ini terletak"
+    },
+    {
+      "doc_id": "JATIM_0158",
+      "title": "Pantai Teluk Asmara",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Pantai Teluk Asmara merupakan salah satu pantai paling indah yang terdapat di daerah jawa timur. Pantai ini terletak di kawasan Clungup Mangrove Conservation, Malang. Pantai ini terkenal dengan keindahan pulau pulau keci"
+    },
+    {
+      "doc_id": "JATIM_0041",
+      "title": "Pantai Goa Cina",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Pantai Goa Cina adalah sebuah pantai di pesisir selatan yang terletak di Dusun Tumpak Awu, Desa Sitiarjo, Kecamatan Sumbermanjing Wetan, Kabupaten Malang, Jawa Timur. Nama asli dari pantai ini adalah Pantai Rowo Indah. N"
+    },
+    {
+      "doc_id": "JATIM_0042",
+      "title": "Pantai Clungup",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Pantai Clungup adalah sebuah pantai di pesisir selatan Pulau Jawa yang terletak di tepi Samudera Indonesia secara administratif berada di Desa Sitiarjo, Kecamatan Sumbermanjing Wetan, Kabupaten Malang, Jawa Timur."
+    },
+    {
+      "doc_id": "JATIM_0061",
+      "title": "Pantai Kondang Merak",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Pantai Kondang Merak adalah sebuah pantai di pesisir selatan yang secara administratif berada di Desa Sumberbening, Kecamatan Bantur, Kabupaten Malang, Jawa Timur. Pantai Kondang Merak sudah cukup dikenal bagi wisatawan "
+    },
+    {
+      "doc_id": "JATIM_0063",
+      "title": "Pantai Jonggring Saloka",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Pantai Jonggring Saloka adalah sebuah pantai di pesisir selatan yang terletak di Desa Mentaraman, Kecamatan Donomulyo, Kabupaten Malang, Jawa Timur berjarak sekitar 69 km dari Kota Malang. Nama Jonggring Saloka diambil d"
+    },
+    {
+      "doc_id": "JATIM_0065",
+      "title": "Pantai Kondang Iwak",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Pantai Kondang Iwak adalah sebuah pantai di pesisir selatan yang berada di Dusun Sumberpucung, Desa Tulungrejo, Kecamatan Donomulyo, Kabupaten Malang, Jawa Timur. Dari Kota Malang berjarak sekitar 70 kilometer ke arah se"
+    }
+  ],
+  "Q05": [
+    {
+      "doc_id": "JATIM_005",
+      "title": "Taman Nasional Baluran",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 11.5,
+      "relevance": 2,
+      "snippet": "Taman Nasional Baluran di Situbondo dikenal sebagai Little Africa in Java karena padang savana Bekol yang luas serta habitat satwa liar seperti banteng dan rusa."
+    },
+    {
+      "doc_id": "JATIM_0323",
+      "title": "Gunung Baluran",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Gunung Baluran adalah sebuah gunung di Jawa Timur, Indonesia. Gunung Baluran berketinggian 1.247 meter di atas permukaan laut. Gunung ini secara administratif termasuk dalam wilayah Kabupaten Situbondo. Gunung Baluran me"
+    },
+    {
+      "doc_id": "JATIM_1121",
+      "title": "Taman Nasional Bromo Tengger Semeru",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Taman Nasional Bromo Tengger Semeru adalah taman nasional yang terletak di Jawa Timur, Indonesia, tepatnya di sebelah timur Malang, barat Lumajang, selatan Pasuruan dan Probolinggo, serta tenggara Surabaya, ibu kota Jawa"
+    },
+    {
+      "doc_id": "JATIM_006",
+      "title": "Baluran National Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 2,
+      "snippet": "Baluran National Park in Situbondo, East Java is nicknamed Little Africa in Java due to its expansive Bekol savanna and wildlife including wild banteng and deer."
+    },
+    {
+      "doc_id": "JATIM_0102",
+      "title": "Taman Wisata Wendit",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Taman Wisata Wendit, terletak di Desa Mangliawan, Kec. Pakis, Kabupaten Malang, Jawa Timur. Berjarak ± 7 km dari pusat Kota Malang. Lokasinya terletak di tepi kanan jalan utama arah ke Gunung Bromo melalui Tumpang via Gu"
+    },
+    {
+      "doc_id": "JATIM_0104",
+      "title": "Taman Hutan Raya Raden Soerjo",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Taman Hutan Raya Raden Soerjo (disingkat Tahura R. Soerjo) adalah sebuah kawasan taman hutan raya yang berada di dalam kompleks gunung Arjuno-Welirang-Anjasmoro. Wilayah taman hutan raya ini secara administratif termasuk"
+    },
+    {
+      "doc_id": "JATIM_0107",
+      "title": "The Grand Taman Safari Prigen Jawa Timur",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "The Grand Taman Safari Prigen Jawa Timur adalah salah satu safari park terluas di Asia, yang terletak di lereng Gunung Arjuno, Kecamatan Prigen, Kabupaten Pasuruan, Jawa Timur. Memiliki berbagai macam spesies hewan dan a"
+    },
+    {
+      "doc_id": "JATIM_0113",
+      "title": "Taman Idaman Hati",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Taman Idaman Hati adalah salah satu taman terbuka yang berada di Kecamatan Wlingi, Kabupaten Blitar, Jawa Timur. Tempat ini merupakan salah satu ikon Wlingi dan menjadi destinasi wisata pada siang atau malam hari. Tempat"
+    },
+    {
+      "doc_id": "JATIM_0164",
+      "title": "Taman Wisata Ngembag",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Taman Wisata Ngembag-Indonesia adalah lokasi pariwisata di Indonesia alam yang berada di wilayah Kabupaten Ponorogo. Secara bahasa Embag merupakan tempat yang becek dan penuh dengan air. Sehingga daerah ini dinamakan den"
+    },
+    {
+      "doc_id": "JATIM_0165",
+      "title": "Taman Kebon Ratu",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Taman Kebon Ratu (Dikenal juga Taman Keplaksari) merupakan sebuah ruang terbuka hijau (RTH) yang berlokasi di Desa Keplaksari Kecamatan Peterongan Kabupaten Jombang. Taman Kebon Ratu berada di lokasi yang mudah dijangkau"
+    },
+    {
+      "doc_id": "JATIM_0166",
+      "title": "Taman Brantas",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Taman Brantas adalah taman dan ruang terbuka hijau (RTH) yang terletak di Kota Kediri, Jawa Timur. Lokasinya berada di pinggir Sungai Brantas atau di sebelah utara Jembatan Brawijaya. Menurut data Dinas Lingkungan Hidup,"
+    },
+    {
+      "doc_id": "JATIM_0167",
+      "title": "Taman Hijau Simpang Lima Gumul",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Taman Hijau Simpang Lima Gumul atau Taman Hijau SLG adalah taman dan ruang terbuka hijau yang berada di Kawasan Simpang Lima Gumul, Kabupaten Kediri, Jawa Timur. Lokasinya berada di arah barat laut dari Monumen Simpang L"
+    }
+  ],
+  "Q06": [
+    {
+      "doc_id": "JATIM_0039",
+      "title": "Gapura Bajang Ratu",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Gapura Bajang Ratu atau juga dikenal dengan nama Candi Bajang Ratu adalah sebuah gapura / candi peninggalan Majapahit yang berada di Desa Temon, Kecamatan Trowulan, Kabupaten Mojokerto, Jawa Timur, Indonesia. Bangunan in"
+    },
+    {
+      "doc_id": "JATIM_0449",
+      "title": "Gapura Wringinlawang",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 7.5,
+      "relevance": 2,
+      "snippet": "Gapura Wringinlawang adalah sebuah gapura peninggalan kerajaan Majapahit abad ke-14 yang berada di Jatipasar, Kecamatan Trowulan, Kabupaten Mojokerto, Jawa Timur, Indonesia. Bangunan ini terletak tak jauh ke selatan dari"
+    },
+    {
+      "doc_id": "JATIM_0409",
+      "title": "Candi Medalem",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Candi Medalem adalah struktur purbakala dari masa klasik yang terletak di Desa Medalem, Kecamatan Tulangan, Sidoarjo, Jawa Timur. Bangunan ini merupakan struktur yang ditetapkan sebagai cagar budaya. Berdasarkan ukuran, "
+    },
+    {
+      "doc_id": "JATIM_0412",
+      "title": "Candi Bocok",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Candi Bocok adalah candi yang terletak di Desa Pondok Agung, Kasembon, Malang, Jawa Timur. Candi Bocok saat ditemukan kondisinya sudah tidak utuh lagi. Candi yang merupakan peninggalan kerajaan Majapahit ini kondisi bang"
+    },
+    {
+      "doc_id": "JATIM_0415",
+      "title": "Candi Gentong",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Candi Gentong merupakan bangunan bercorak Buddha yang terletak di Desa Trowulan, Kecamatan Trowulan, Kabupaten Mojokerto, Jawa Timur, berdekatan dengan Candi Brahu di sisi timur. Berdasarkan bukti arkeologis, candi ini d"
+    },
+    {
+      "doc_id": "JATIM_0421",
+      "title": "Gapura Jedong",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Gapura Jedong (disebut juga Candi Jedong) adalah bangunan gapura dengan tipe paduraksa. Bangunan yang diperkirakan didirikan pada abad ke-14 (masa Kerajaan Majapahit ) ini terletak di lereng utara Bukit Gajahmungkur, yai"
+    },
+    {
+      "doc_id": "JATIM_0450",
+      "title": "Candi Kalicilik",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Candi Kalicilik merupakan salah satu peninggalan pada masa kerajaan Majapahit, sebuah candi Hindu yang terletak di Desa Candirejo, Kecamatan Ponggok, Kabupaten Blitar, Jawa Timur. Bangunan candi ini terbuat dari bata mer"
+    },
+    {
+      "doc_id": "JATIM_0467",
+      "title": "Candi Tikus",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Candi Tikus adalah sebuah peninggalan dari kerajaan yang bercorak Hindu yang terletak di Kompleks Trowulan, tepatnya di dukuh Dinuk, Desa Temon, Kecamatan Trowulan, Kabupaten Mojokerto, Jawa Timur. Nama ‘Tikus' hanya mer"
+    },
+    {
+      "doc_id": "JATIM_0273",
+      "title": "Museum Trowulan",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 2,
+      "snippet": "Pusat Informasi Majapahit (PIM) atau yang lebih dikenal dengan Museum Trowulan adalah museum arkeologi yang terletak di Trowulan, Mojokerto, Jawa Timur, Indonesia. Museum ini dibangun untuk menyimpan berbagai artefak dan"
+    },
+    {
+      "doc_id": "JATIM_0398",
+      "title": "Candi Jawi",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Candi Jawi (nama asli: Jajawa / ꦗꦗꦮ) adalah candi yang dibangun sekitar abad ke-13 dan merupakan peninggalan bersejarah Hindu-Buddha Kerajaan Singhasari yang terletak di kaki Gunung Welirang, tepatnya di Desa Candi Wates"
+    },
+    {
+      "doc_id": "JATIM_0400",
+      "title": "Candi Brahu",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 2,
+      "snippet": "Candi Brahu merupakan salah satu candi yang terletak di dalam kawasan situs arkeologi Trowulan, bekas ibu kota Majapahit. Tepatnya, candi ini berada di Dukuh Jambu Mente, Desa Bejijong, Kecamatan Trowulan, Kabupaten Mojo"
+    },
+    {
+      "doc_id": "JATIM_0401",
+      "title": "Candi Bangkal",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 2,
+      "snippet": "Candi Bangkal adalah sebuah candi peninggalan Majapahit yang terletak di Dusun Bangkal, Desa Candiharjo, Kecamatan Ngoro, Kabupaten Mojokerto, Jawa Timur. Alas candi berbentuk segi empat. Pada kaki candi terdapat tangga "
+    }
+  ],
+  "Q07": [
+    {
+      "doc_id": "JATIM_0203",
+      "title": "Tugu Pahlawan",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Tugu Pahlawan adalah sebuah monumen yang menjadi markah tanah Kota Surabaya. Tinggi monumen ini adalah 41,15 meter dan berbentuk lingga atau paku terbalik. Tubuh monumen berbentuk lengkungan-lengkungan (canalures) sebany"
+    },
+    {
+      "doc_id": "JATIM_0314",
+      "title": "Museum Olahraga Surabaya",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Museum Olahraga Surabaya (MOS) merupakan sebuah museum yang dibangun untuk menggambarkan semangat berolahraga bangsa Indonesia di Surabaya. Museum ini terletak di Jalan Indragiri No.6, Gelora Pancasila, Kota Surabaya. Mu"
+    },
+    {
+      "doc_id": "JATIM_0185",
+      "title": "Monumen Simpang Lima Gumul",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Monumen Simpang Lima Gumul atau disebut Monumen SLG atau Tugu SLG (bahasa Jawa: ꦩꦺꦴꦤꦸꦩꦺꦤ꧀ꦱꦶꦩ꧀ꦥꦁꦭꦶꦩꦒꦸꦩꦸꦭ꧀, translit. Monumèn Simpang Lima Gumul) adalah bangunan yang menjadi ikon Kabupaten Kediri yang berbentuk bangunan p"
+    },
+    {
+      "doc_id": "JATIM_0294",
+      "title": "Monumen Kapal Selam",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Monumen Kapal Selam, atau disingkat Monkasel, adalah sebuah museum kapal selam yang terdapat di Embong Kaliasin, Genteng, Surabaya. Terletak di pusat kota yaitu di Jalan Pemuda No. 39, tepat di sebelah Plaza Surabaya, da"
+    },
+    {
+      "doc_id": "JATIM_0312",
+      "title": "Museum Polrestabes Surabaya",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Museum Polrestabes Surabaya adalah sebuah museum yang terletak di Jalan Raya Taman Sikatan Nomor 1, Kelurahan Krembangan Selatan, Kecamatan Krembangan, Kota Surabaya, Provinsi Jawa Timur. Statusnya sebagai museum khusus "
+    },
+    {
+      "doc_id": "JATIM_0014",
+      "title": "Alun-Alun Tugu",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Alun-Alun Tugu atau Alun-Alun Bundar adalah alun-alun atau tanah lapang yang terletak di Kota Malang, Jawa Timur. Alun- alun ini dibangun pada tahun 1920 oleh orang Belanda Thomas Karsten. Di bagian tengah alun-alun ini "
+    },
+    {
+      "doc_id": "JATIM_0204",
+      "title": "Heroes Monument",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 3.5,
+      "relevance": 2,
+      "snippet": "The Heroes Monument (Indonesian: Tugu Pahlawan) is a monument in Surabaya, East Java, Indonesia. It is the main symbol of the city, dedicated to the people who died during the Battle of Surabaya on 10 November 1945. The "
+    },
+    {
+      "doc_id": "JATIM_0207",
+      "title": "Kebun Binatang Surabaya",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Kebun Binatang Surabaya (Dialek Arekan: Kebon Binatang Suroboyo, disingkat KBS) adalah salah satu kebun binatang yang populer di Indonesia dan terletak di Surabaya. KBS merupakan kebun binatang yang pernah terlengkap se-"
+    },
+    {
+      "doc_id": "JATIM_0208",
+      "title": "Surabaya Zoo",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Surabaya Zoo (Indonesian: Kebun Binatang Surabaya; sometimes abbreviated as KBS and Bonbin), is a 15-hectare (37-acre) zoo located in the city of Surabaya in East Java."
+    },
+    {
+      "doc_id": "JATIM_0277",
+      "title": "Museum Bank Indonesia Surabaya",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Cagar Budaya Bank Indonesia terletak di Surabaya, Indonesia. Cagar Budaya ini secara khusus didirikan oleh Bank Indonesia dan dibuka pada tanggal 27 Januari 2012 setelah direstorasikan. Cagar Budaya yang menempati gedung"
+    },
+    {
+      "doc_id": "JATIM_0278",
+      "title": "Bank Indonesia Museum, Surabaya",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Bank Indonesia Museum (Indonesian: Museum Bank Indonesia) is a bank museum located in Surabaya, Indonesia. It was officially founded by Bank Indonesia and was opened on 27 January 2012 after its restoration. The museum o"
+    },
+    {
+      "doc_id": "JATIM_0298",
+      "title": "Museum Kesehatan Surabaya",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Museum Kesehatan Dr. Adhyatma, MPH adalah museum kesehatan yang dirintis Pemerintah Indonesia melalui Departemen Kesehatan pada 16 Desember 2003. Museum ini terletak di Jl. Indrapura 17, Surabaya, Jawa Timur."
+    }
+  ],
+  "Q08": [
+    {
+      "doc_id": "JATIM_0112",
+      "title": "Wisata Payung Batu",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 7.5,
+      "relevance": 1,
+      "snippet": "Wisata Payung Batu merupakan salah satu dari sekian banyak lokasi wisata yang terdapat di kota Batu, Kabupaten Malang, Jawa Timur, Indonesia. Wisata ini pada setiap akhir pekan selalu ramai dikunjungi oleh wisatawan dari"
+    },
+    {
+      "doc_id": "JATIM_0213",
+      "title": "Museum Angkut",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Museum Angkut merupakan museum transportasi dan tempat wisata modern yang terletak di Jl. Terusan Sultan Agung Atas No. 2, Kota Batu, Jawa Timur, sekitar 20 km dari Kota Malang. Museum ini terletak di kawasan seluas 3,8 "
+    },
+    {
+      "doc_id": "JATIM_0254",
+      "title": "Museum Malang Tempoe Doeloe",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Museum Malang Tempoe Doeloe adalah sebuah museum yang berlokasi di Jalan Gajah Mada 18-6, Kecamatan Klojen, Kota Malang. Lokasi bangunan Museum Malang Tempo Doeloe berada di belakang Balai Kota Malang. Kepemilikan Museum"
+    },
+    {
+      "doc_id": "JATIM_0257",
+      "title": "Museum Pendidikan Kota Malang",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Museum Pendidikan Kota Malang adalah museum khusus yang menyediakan koleksi berupa berbagai alat pendukung pendidikan di Indonesia dan budaya Indonesia di masa lalu. Pendirian museum dilakukan pada tahun 2010. Museum ini"
+    },
+    {
+      "doc_id": "JATIM_0015",
+      "title": "Batu Secret Zoo",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 2,
+      "snippet": "Batu Secret Zoo merupakan tempat wisata dan kebun binatang modern yang terletak di Kota Batu, Jawa Timur. Batu Secret Zoo yang berada di tanah seluas 14 hektare tersebut merupakan bagian dari Jatim Park 2, selain Pohon I"
+    },
+    {
+      "doc_id": "JATIM_0253",
+      "title": "Museum Brawijaya",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Museum Brawijaya adalah sebuah museum militer yang berada di Malang, Jawa Timur. Museum Brawijaya merupakan museum perjuangan yang dibangun atas prakarsa Brigjen TNI (Purn) Soerachman ketika menjabat sebagai Pangdam VIII"
+    },
+    {
+      "doc_id": "JATIM_0259",
+      "title": "Museum Kesehatan Jiwa",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "Museum Kesehatan Jiwa adalah museum khusus yang mengoleksi benda-benda yang berhubungan dengan kesehatan jiwa. Lokasinya di Desa Sumberporong, Kecamatan Lawang, Kabupaten Malang, Provinsi Jawa Timur, Indonesia. Museum Ke"
+    },
+    {
+      "doc_id": "JATIM_0267",
+      "title": "Museum Motor Klasik SMK NMC",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Museum Motor Klasik SMK NMC adalah museum yang dibangun pada Maret 2022 oleh SMK NMC. Museum ini tidak hanya menjadi tempat praktik bagi siswa, tetapi juga sarana edukasi bagi masyarakat umum untuk mengenal sejarah dan p"
+    },
+    {
+      "doc_id": "JATIM_0281",
+      "title": "Museum Zoologi Frater Vianney",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Museum Zoologi Frater Vianney adalah museum khusus yang mengoleksi beragam hewan untuk memberikan informasi tentang zoologi. Letak museum ini di Kota Malang. Nama museum ini diambil dari nama seorang biarawan bernama Fra"
+    },
+    {
+      "doc_id": "JATIM_0070",
+      "title": "Kampung Wisata Jodipan",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Kampung Wisata Jodipan adalah kampung wisata pertama di Kota Malang berupa sederetan rumah warga di tepi Sungai Brantas yang menampilkan dinding dengan aneka warna yang menarik dan tidak monoton. Kampung ini terletak di "
+    },
+    {
+      "doc_id": "JATIM_0102",
+      "title": "Taman Wisata Wendit",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Taman Wisata Wendit, terletak di Desa Mangliawan, Kec. Pakis, Kabupaten Malang, Jawa Timur. Berjarak ± 7 km dari pusat Kota Malang. Lokasinya terletak di tepi kanan jalan utama arah ke Gunung Bromo melalui Tumpang via Gu"
+    },
+    {
+      "doc_id": "JATIM_0122",
+      "title": "Museum Satwa",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 2,
+      "snippet": "Museum Satwa adalah sebuah museum yang terletak di Kota Batu, Jawa Timur. Keberadaan Museum Satwa menjadi salah satu ikon pariwisata Jawa Timur yang terletak di bagian barat Kota Batu dan termasuk dalam kawasan Jatim Par"
+    }
+  ],
+  "Q09": [
+    {
+      "doc_id": "JATIM_0169",
+      "title": "Taman Hutan Kota Pare",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 10.5,
+      "relevance": 2,
+      "snippet": "Taman Hutan Kota Pare adalah taman dan ruang terbuka hijau (RTH) yang berada di Kecamatan Pare, Kabupaten Kediri, Jawa Timur. Taman yang diresmikan pada 2019 ini memiliki luas sekitar 1.5 hektare dan dibangun di sekitar "
+    },
+    {
+      "doc_id": "JATIM_0170",
+      "title": "Taman Sekartaji Kediri",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 10.5,
+      "relevance": 2,
+      "snippet": "Taman Sekartaji Kediri adalah taman dan ruang terbuka hijau bertema industrialis yang berada di Kelurahan Mojoroto, Kota Kediri, Jawa Timur. Taman yang diresmikan pada 2017 ini memiliki luas 6.225 meter persegi. Berada d"
+    },
+    {
+      "doc_id": "JATIM_0175",
+      "title": "Taman Memorial Kediri",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 10.5,
+      "relevance": 2,
+      "snippet": "Taman Memorial Kediri atau yang juga dikenal sebagai Kediri Memorial Park merupakan taman kontemporer dan ruang terbuka hijau perkotaan yang terletak di Kota Kediri, Jawa Timur. Taman ini berlokasi di seberang Taman Maka"
+    },
+    {
+      "doc_id": "JATIM_0167",
+      "title": "Taman Hijau Simpang Lima Gumul",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 9.5,
+      "relevance": 2,
+      "snippet": "Taman Hijau Simpang Lima Gumul atau Taman Hijau SLG adalah taman dan ruang terbuka hijau yang berada di Kawasan Simpang Lima Gumul, Kabupaten Kediri, Jawa Timur. Lokasinya berada di arah barat laut dari Monumen Simpang L"
+    },
+    {
+      "doc_id": "JATIM_0166",
+      "title": "Taman Brantas",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Taman Brantas adalah taman dan ruang terbuka hijau (RTH) yang terletak di Kota Kediri, Jawa Timur. Lokasinya berada di pinggir Sungai Brantas atau di sebelah utara Jembatan Brawijaya. Menurut data Dinas Lingkungan Hidup,"
+    },
+    {
+      "doc_id": "JATIM_0171",
+      "title": "Taman Tempurejo",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Taman Tempurejo atau yang juga sering disebut sebagai Taman Kota Tempurejo dan Taman Herbal merupakan ruang terbuka hijau yang berlokasi di Kecamatan Pesantren, Kota Kediri, Jawa Timur. Taman yang memiliki luas sebesar 2"
+    },
+    {
+      "doc_id": "JATIM_0172",
+      "title": "Taman Ngronggo",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Taman Ngronggo adalah taman kota dan ruang terbuka hijau yang berlokasi di Kota Kediri, Jawa Timur. Diresmikan pada 2014, taman yang berlokasi di Kelurahan Ngronggo, Kecamatan Kota, Kota Kediri ini memiliki luas lahan se"
+    },
+    {
+      "doc_id": "JATIM_0210",
+      "title": "Taman Bungkul",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Taman Bungkul adalah taman wisata kota dan ruang terbuka hijau yang terletak di pusat kota Surabaya, Jawa Timur, tepatnya di Jalan Raya Darmo. Taman yang diresmikan pada 21 Maret 2007, ini berdiri di area seluas 900 mete"
+    },
+    {
+      "doc_id": "JATIM_0224",
+      "title": "Hutan Kota Pakal",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Hutan Kota Pakal atau sering juga disebut Taman Hutan Raya Pakal (Tahura Pakal) adalah kawasan ruang terbuka hijau di Kota Surabaya, Jawa Timur. Lokasi tepatnya di Kelurahan Pakal, Kecamatan Pakal, Surabaya. Hutan kota y"
+    },
+    {
+      "doc_id": "JATIM_0225",
+      "title": "Taman Hutan Raya Lempung",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Taman Hutan Raya Lempung adalah ruang terbuka hijau dan kawasan penghijauan serta pencegahan banjir di Kecamatan Sambikerep, Kota Surabaya, Jawa Timur. Lokasinya terletak di Jalan Lempung Perdana Gang IV RT 02 RW 05 Kelu"
+    },
+    {
+      "doc_id": "JATIM_0226",
+      "title": "Hutan Kota Balas Klumprik",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Hutan Kota Balas Klumprik atau yang juga dikenal sebagai Taman Hutan Raya Balas Klumprik (Tahura Balas Klumprik) merupakan kawasan hutan kota dan ruang terbuka hijau di Kota Surabaya, Jawa Timur. Alamatnya di Kelurahan B"
+    },
+    {
+      "doc_id": "JATIM_1139",
+      "title": "Hutan Kota Joyoboyo",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Hutan Kota Joyoboyo, yang sebagian areanya diperuntukkan sebagai Taman Hutan Joyoboyo adalah ruang terbuka hijau (RTH) yang terletak di Kota Kediri, Jawa Timur. Luas lahannya mencapai sekitar 35.000 meter persegi dan ber"
+    }
+  ],
+  "Q10": [
+    {
+      "doc_id": "JATIM_007",
+      "title": "Rawon",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 7.5,
+      "relevance": 2,
+      "snippet": "Rawon adalah masakan khas Jawa Timur berupa sup daging sapi berkuah hitam pekat yang menggunakan keluak sebagai bumbu utama dan disajikan bersama tauge pendek serta telur asin."
+    },
+    {
+      "doc_id": "JATIM_1152",
+      "title": "Bakwan surabaya",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Bakwan surabaya adalah salah satu makanan khas Kota Surabaya, Jawa Timur, yang mirip dengan Bakso Malang. Makanan yang merupakan hasil asimilasi dengan makanan khas Tiongkok ini berbahan utama daging kambing. Seporsi bak"
+    },
+    {
+      "doc_id": "JATIM_0036",
+      "title": "Jawa Timur Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 6,
+      "relevance": 0,
+      "snippet": "Jawa Timur Park, commonly known as Jatim Park, East Java Park, Eastern Java Park, or JTP, is a complex of recreational and learning parks located in Batu, East Java, Indonesia. The complex has 3 parks, Jatim Park 1, Jati"
+    },
+    {
+      "doc_id": "JATIM_0107",
+      "title": "The Grand Taman Safari Prigen Jawa Timur",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6,
+      "relevance": 0,
+      "snippet": "The Grand Taman Safari Prigen Jawa Timur adalah salah satu safari park terluas di Asia, yang terletak di lereng Gunung Arjuno, Kecamatan Prigen, Kabupaten Pasuruan, Jawa Timur. Memiliki berbagai macam spesies hewan dan a"
+    },
+    {
+      "doc_id": "JATIM_0341",
+      "title": "Gunung di Jawa Timur",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6,
+      "relevance": 0,
+      "snippet": "Gunung di Jawa Timur adalah gunung-gunung yang terdapat di wilayah Jawa Timur. Jenis gunung di Jawa Timur berdasarkan keaktifan gunung dalam melakukan letusan gunung api, yaitu gunung berapi tidur dan gunung berapi aktif"
+    },
+    {
+      "doc_id": "JATIM_0382",
+      "title": "Gunung Merapi (Jawa Timur)",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6,
+      "relevance": 0,
+      "snippet": "Gunung Merapi (2.799 meter dpl) adalah gunung api (istirahat) yang terletak di Jawa Timur, Indonesia. Posisinya berada di Kabupaten Banyuwangi dan merupakan salah satu gunung yang berada dalam kawasan Pegunungan Ijen. Pu"
+    },
+    {
+      "doc_id": "JATIM_1136",
+      "title": "Dinas Kehutanan Provinsi Jawa Timur",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6,
+      "relevance": 0,
+      "snippet": "Dinas Kehutanan Provinsi Jawa Timur sebagai salah satu unsur pelaksana otonomi daerah Pemerintah Provinsi Jawa Timur dipimpin oleh Kepala Dinas Kehutanan yang berada di bawah dan bertanggung jawab kepada Gubernur Jawa Ti"
+    },
+    {
+      "doc_id": "JATIM_1260",
+      "title": "Pecel Rawon",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Pecel Rawon adalah hidangan khas Banyuwangi yang menggabungkan dua kuliner menjadi satu, yaitu pecel dan rawon. Pecel rawon telah tercatat sebagai Pengetahuan Tradisional (PT) asli Bumi Blambangan. Pecel adalah sayuran r"
+    },
+    {
+      "doc_id": "JATIM_0298",
+      "title": "Museum Kesehatan Surabaya",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5,
+      "relevance": 0,
+      "snippet": "Museum Kesehatan Dr. Adhyatma, MPH adalah museum kesehatan yang dirintis Pemerintah Indonesia melalui Departemen Kesehatan pada 16 Desember 2003. Museum ini terletak di Jl. Indrapura 17, Surabaya, Jawa Timur."
+    },
+    {
+      "doc_id": "JATIM_0312",
+      "title": "Museum Polrestabes Surabaya",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5,
+      "relevance": 0,
+      "snippet": "Museum Polrestabes Surabaya adalah sebuah museum yang terletak di Jalan Raya Taman Sikatan Nomor 1, Kelurahan Krembangan Selatan, Kecamatan Krembangan, Kota Surabaya, Provinsi Jawa Timur. Statusnya sebagai museum khusus "
+    },
+    {
+      "doc_id": "JATIM_0316",
+      "title": "Museum Pendidikan Surabaya",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5,
+      "relevance": 0,
+      "snippet": "Museum Pendidikan Surabaya terletak di Jalan Genteng Kali No 10, Kel. Genteng, Kec. Genteng, Surabaya, Jawa Timur. Museum ini menjadi sarana kegiatan edukasi, riset, dan rekreasi di Kota Surabaya. Pengunjung dapat menikm"
+    },
+    {
+      "doc_id": "JATIM_0484",
+      "title": "Stasiun Surabaya Kota",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 5,
+      "relevance": 0,
+      "snippet": "Stasiun Surabaya Kota (SB) atau yang lebih populer dengan nama Stasiun Semut merupakan stasiun kereta api kelas besar tipe B yang terletak di Bongkaran, Pabean Cantian, Surabaya; termasuk dalam pengelolaan Daerah Operasi"
+    }
+  ],
+  "Q11": [
+    {
+      "doc_id": "JATIM_009",
+      "title": "Rujak Cingur",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 10.5,
+      "relevance": 2,
+      "snippet": "Rujak cingur adalah makanan tradisional khas Surabaya yang memadukan irisan cingur atau moncong sapi rebus dengan buah, sayuran, tempe, tahu, dan bumbu petis udang."
+    },
+    {
+      "doc_id": "JATIM_010",
+      "title": "Rujak Cingur Surabaya",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 10.5,
+      "relevance": 2,
+      "snippet": "Rujak cingur is an iconic Surabaya dish combining boiled beef snout slices with tropical fruits, vegetables, tofu, tempeh, and a savory black shrimp paste sauce called petis."
+    },
+    {
+      "doc_id": "JATIM_1245",
+      "title": "Rujak petis",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 9.5,
+      "relevance": 1,
+      "snippet": "Rujak petis (carakan: ꦫꦸꦗꦏ꧀ꦥꦼꦠꦶꦱ꧀) sering pula hanya disebut sebagai rujak adalah salah satu makanan tradisional varian Rujak berasal dari wilayah Surabaya, Gresik, Mojokerto, Jombang, dan sekitarnya yang mudah ditemukan"
+    },
+    {
+      "doc_id": "JATIM_1152",
+      "title": "Bakwan surabaya",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "Bakwan surabaya adalah salah satu makanan khas Kota Surabaya, Jawa Timur, yang mirip dengan Bakso Malang. Makanan yang merupakan hasil asimilasi dengan makanan khas Tiongkok ini berbahan utama daging kambing. Seporsi bak"
+    },
+    {
+      "doc_id": "JATIM_1244",
+      "title": "Rujak soto",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Rujak soto is an Indonesian traditional salad made up of unique blend between beef soto and rujak cingur. A local speciality in which the vegetables (water spinach and bean sprouts) rujak served with lontong rice cake in"
+    },
+    {
+      "doc_id": "JATIM_1254",
+      "title": "Rujak gobet",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Rujak gobet adalah sebuah jenis rujak khas Malang yang terbuat dari berbagai macam buah-buahan yang diserut halus dan direndam dalam kuah bumbu pedas, manis, dan gurih. Rujak tersebut berisi buah lokal seperti kedondong,"
+    },
+    {
+      "doc_id": "JATIM_1243",
+      "title": "Rujak soto",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Rujak soto adalah masakan khas Kabupaten Banyuwangi, Jawa Timur. Masakan ini merupakan paduan unik antara rujak sayur dengan soto, bisa soto daging (daging sapi) atau soto babat. Bahkan ada juga yang memadukan dengan sot"
+    },
+    {
+      "doc_id": "JATIM_1267",
+      "title": "Tahu campur",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Tahu campur merupakan kuliner otentik yang berasal dari Desa Padenganploso, Kabupaten Lamongan, Jawa Timur. Hidangan ini menyajikan perpaduan daging sapi kenyal, kikil, tahu goreng, perkedel singkong, mi kuning, serta sa"
+    },
+    {
+      "doc_id": "JATIM_1278",
+      "title": "Siwil",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Siwil adalah makanan khas Madura dari Kecamatan Socah, Kabupaten Bangkalan. Siwil terbuat dari tepung tapioka dan terasi. Siwil biasanya dibuat sebagai rujak (Rujak Siwil) dengan mencampur siwil dengan bumbu petis. Siwil"
+    },
+    {
+      "doc_id": "JATIM_1190",
+      "title": "Lontong kupang",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Lontong kupang atau kupang lontong merupakan hidangan khas dari Sidoarjo, Jawa Timur yang terdiri dari irisan lontong sebagai dasar, ditambah kupang dan disiram dengan kuah petis. Asal-usul lontong kupang berakar kuat pa"
+    },
+    {
+      "doc_id": "JATIM_1198",
+      "title": "Lentho",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Lentho adalah makanan khas Jawa di Indonesia, yang juga digunakan sebagai bahan racikan lontong balap di Surabaya. Lentho terbuat dari kacang tolo, tetapi bisa juga dari kacang hijau. Selain dipergunakan untuk racikan lo"
+    },
+    {
+      "doc_id": "JATIM_1226",
+      "title": "Nasi sayur",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Nasi Sayur (bahasa Jawa sega sayur) adalah salah satu makanan khas Kota Surabaya. Makanan sederhana ini bahan-bahannya antara lain sayur sawi, cabe, mie kuning dan daging ayam yang dimasak bersama-sama dengan bumbu khusu"
+    }
+  ],
+  "Q12": [
+    {
+      "doc_id": "JATIM_011",
+      "title": "Soto Lamongan",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Soto Lamongan merupakan soto ayam berkuah kuning gurih khas Kabupaten Lamongan yang memiliki ciri khas taburan bubuk koya dari kerupuk udang dan bawang putih."
+    },
+    {
+      "doc_id": "JATIM_012",
+      "title": "Bakso Malang",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Bakso Malang adalah hidangan bakso sapi khas Kota Malang yang disajikan lengkap dengan tahu, siomay, pangsit goreng, mie kuning, dan kuah kaldu sapi hangat."
+    },
+    {
+      "doc_id": "JATIM_1153",
+      "title": "Bakso malang",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Bakso malang adalah hidangan bakso yang banyak ditemui di seluruh belahan Kota Malang dan Kabupaten Malang, Jawa Timur. Sedikit berbeda dengan hidangan bakso pada umumnya, Bakso Malang tidak hanya terdiri dari sejumlah b"
+    },
+    {
+      "doc_id": "JATIM_1270",
+      "title": "Soto ayam Ambengan",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Soto ayam Ambengan adalah salah satu makanan khas Kota Surabaya. Berbeda dengan soto ayam dari daerah lainnya di Indonesia, makanan khas Surabaya ini memiliki warna kuah lebih kuning pekat karena memakai kunir dalam pemb"
+    },
+    {
+      "doc_id": "JATIM_1243",
+      "title": "Rujak soto",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Rujak soto adalah masakan khas Kabupaten Banyuwangi, Jawa Timur. Masakan ini merupakan paduan unik antara rujak sayur dengan soto, bisa soto daging (daging sapi) atau soto babat. Bahkan ada juga yang memadukan dengan sot"
+    },
+    {
+      "doc_id": "JATIM_1244",
+      "title": "Rujak soto",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Rujak soto is an Indonesian traditional salad made up of unique blend between beef soto and rujak cingur. A local speciality in which the vegetables (water spinach and bean sprouts) rujak served with lontong rice cake in"
+    },
+    {
+      "doc_id": "JATIM_0025",
+      "title": "Balai Kota Malang",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3,
+      "relevance": 0,
+      "snippet": "Balai Kota Malang adalah salah satu bangunan peninggalan pemerintah kolonial Hindia Belanda. Bangunan ini terletak di lingkaran jalan Tugu Kota Malang dengan arsitektur kolonial Belanda. Sebelum tahun 1914 Malang masih m"
+    },
+    {
+      "doc_id": "JATIM_0099",
+      "title": "Wisata Bahari Lamongan",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3,
+      "relevance": 1,
+      "snippet": "Wisata Bahari Lamongan atau disingkat WBL adalah tempat wisata bahari yang terletak di Kecamatan Paciran, Kabupaten Lamongan, Jawa Timur. Tempat wisata ini dibuka sejak 14 November 2004. Wisata Bahari Lamongan dikelola o"
+    },
+    {
+      "doc_id": "JATIM_0174",
+      "title": "Taman Krida Budaya Kota Malang",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3,
+      "relevance": 1,
+      "snippet": "Taman Krida Budaya Kota Malang merupakan sebuah taman yang digunakan sebagai tempat penyelenggaraan kegiatan seni budaya dan pariwisata di Jawa Timur. Taman ini terletak di Jalan Soekarno Hatta, No 7, Jatimulyo, Kec. Low"
+    },
+    {
+      "doc_id": "JATIM_0254",
+      "title": "Museum Malang Tempoe Doeloe",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3,
+      "relevance": 1,
+      "snippet": "Museum Malang Tempoe Doeloe adalah sebuah museum yang berlokasi di Jalan Gajah Mada 18-6, Kecamatan Klojen, Kota Malang. Lokasi bangunan Museum Malang Tempo Doeloe berada di belakang Balai Kota Malang. Kepemilikan Museum"
+    },
+    {
+      "doc_id": "JATIM_0257",
+      "title": "Museum Pendidikan Kota Malang",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3,
+      "relevance": 1,
+      "snippet": "Museum Pendidikan Kota Malang adalah museum khusus yang menyediakan koleksi berupa berbagai alat pendukung pendidikan di Indonesia dan budaya Indonesia di masa lalu. Pendirian museum dilakukan pada tahun 2010. Museum ini"
+    },
+    {
+      "doc_id": "JATIM_0353",
+      "title": "Mount Lamongan",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 3,
+      "relevance": 1,
+      "snippet": "Mount Lamongan or Mount Lemongan is a small stratovolcano located between the massif Tengger caldera complex and Iyang-Argapura volcano complex in East Java, Indonesia. The volcano is surrounded by maars and cinder cones"
+    }
+  ],
+  "Q13": [
+    {
+      "doc_id": "JATIM_002",
+      "title": "Mount Bromo",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 11.5,
+      "relevance": 2,
+      "snippet": "Mount Bromo is an active volcano and famous tourist destination in East Java, Indonesia, renowned for sunrise viewpoints overlooking the Tengger caldera and Sea of Sand."
+    },
+    {
+      "doc_id": "JATIM_1122",
+      "title": "Bromo Tengger Semeru National Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 9.5,
+      "relevance": 1,
+      "snippet": "Bromo Tengger Semeru National Park (Indonesian: Taman Nasional Bromo Tengger Semeru; abbreviated as TNBTS) is a national park located in East Java, Indonesia, to the east of Malang, to the west of Lumajang, to the south "
+    },
+    {
+      "doc_id": "JATIM_0329",
+      "title": "Mount Batok",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 8.5,
+      "relevance": 1,
+      "snippet": "Mount Batok is a cinder cone located in East Java, Indonesia. This volcano has an elevation of 2,440 metres (8,005 ft) above sea level, and is located between four regencies: Probolinggo Regency, Pasuruan Regency, Lumaja"
+    },
+    {
+      "doc_id": "JATIM_0353",
+      "title": "Mount Lamongan",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 7.5,
+      "relevance": 0,
+      "snippet": "Mount Lamongan or Mount Lemongan is a small stratovolcano located between the massif Tengger caldera complex and Iyang-Argapura volcano complex in East Java, Indonesia. The volcano is surrounded by maars and cinder cones"
+    },
+    {
+      "doc_id": "JATIM_0047",
+      "title": "Cemoro Lawang",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "The Cemoro Lawang (also known as Cemorolawang, Cemora Lawang, or Cemara Lawang) is a very small hamlet northeast of Mount Bromo (East Java), Indonesia with an altitude of 2,217 meters above sea level. Administratively, t"
+    },
+    {
+      "doc_id": "JATIM_1121",
+      "title": "Taman Nasional Bromo Tengger Semeru",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Taman Nasional Bromo Tengger Semeru adalah taman nasional yang terletak di Jawa Timur, Indonesia, tepatnya di sebelah timur Malang, barat Lumajang, selatan Pasuruan dan Probolinggo, serta tenggara Surabaya, ibu kota Jawa"
+    },
+    {
+      "doc_id": "JATIM_0326",
+      "title": "Mount Butak",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "Mount Butak (Javanese: ꦒꦸꦤꦸꦁꦧꦸꦛꦏ꧀) is a stratovolcano in East Java province on Java island, Indonesia. It is a massive volcano, adjacent to Mount Kawi. There are no historical records of its eruptions."
+    },
+    {
+      "doc_id": "JATIM_0343",
+      "title": "Mount Lawu",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "The Lawu (Javanese: ꦭꦮꦸ), or Mount Lawu (Javanese: ꦒꦸꦤꦸꦁ​​ꦭꦮꦸ, romanized: Gunung Lawu) is a massive compound stratovolcano straddling the border between East Java and Central Java, Indonesia. The north side is deeply ero"
+    },
+    {
+      "doc_id": "JATIM_0348",
+      "title": "Mount Kawi",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "Mount Kawi or Gunung Kawi is a stratovolcano in East Java on Java island, Indonesia. It is a massive volcano, adjacent to Mount Butak. There is no historical record of its eruptions."
+    },
+    {
+      "doc_id": "JATIM_0365",
+      "title": "Mount Penanggungan",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "Mount Penanggungan (Indonesian: Gunung Penanggungan, literally \"Mount of the Suspension\" or \"Burden-Bearing Mountain\") is a small stratovolcano, immediately north of the Arjuno-Welirang volcanic complex in East Java prov"
+    },
+    {
+      "doc_id": "JATIM_0367",
+      "title": "Mount Wilis",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "Mount Wilis is a dormant solitary stratovolcano surrounded by low-elevation plains. It is located in East Java, Java island, Indonesia. Like most volcanoes along the Java trench, Mount Wilis is the result of subduction a"
+    },
+    {
+      "doc_id": "JATIM_0377",
+      "title": "Mount Lurus",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "Mount Lurus is a complex volcano located along the northern coast of East Java, Indonesia. The volcano has produced leucite-bearing rocks with andesitic and trachytic composition."
+    }
+  ],
+  "Q14": [
+    {
+      "doc_id": "JATIM_004",
+      "title": "Ijen Crater",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 9.5,
+      "relevance": 2,
+      "snippet": "Ijen Crater in East Java features a turquoise acidic volcanic lake and is one of the few places in the world where visitors can witness electric blue flames at night."
+    },
+    {
+      "doc_id": "JATIM_003",
+      "title": "Kawah Ijen",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Kawah Ijen adalah danau kawah asam berwarna hijau toska di perbatasan Banyuwangi dan Bondowoso yang terkenal dengan fenomena api biru atau blue fire pada dini hari."
+    },
+    {
+      "doc_id": "JATIM_0160",
+      "title": "Danau Kawah Ijen",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Gunung Ijen adalah sebuah gunung berapi yang terletak di perbatasan Kabupaten Banyuwangi dan Kabupaten Bondowoso, Jawa Timur, Indonesia. Gunung ini memiliki ketinggian 2.386 mdpl. Gunung Ijen terakhir meletus pada 1999. "
+    },
+    {
+      "doc_id": "JATIM_0124",
+      "title": "Pantai Boom Banyuwangi",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Pantai Boom adalah sebuah pantai yang terletak di Kelurahan Kampung Mandar, Kecamatan Banyuwangi, Banyuwangi, Jawa Timur. Pantai ini dulunya merupakan pelabuhan. Saat ini aktivitas pelabuhan masih ada tetapi tidak terlal"
+    },
+    {
+      "doc_id": "JATIM_0161",
+      "title": "Blimbingsari, Blimbingsari, Banyuwangi",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Blimbingsari adalah sebuah nama Desa & Kecamatan di wilayah Kabupaten Banyuwangi, Provinsi Jawa Timur, Indonesia. Letaknya sekitar 17 kilometer ke arah selatan dari pusat kota Banyuwangi. Blimbingsari dulunya merupakan D"
+    },
+    {
+      "doc_id": "JATIM_0623",
+      "title": "Bahasa Madura Banyuwangi",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Bahasa Madura Banyuwangi adalah dialek bahasa Madura yang digunakan di Kabupaten Banyuwangi, Jawa Timur, Indonesia. Bahasa ini terutama digunakan di wilayah bagian barat dan utara yang berbatasan dengan kabupaten-kabupat"
+    },
+    {
+      "doc_id": "JATIM_1072",
+      "title": "Gandrung Banyuwangi",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Gandrung Banyuwangi adalah salah satu jenis tarian tradisional yang berasal dari Banyuwangi. Kesenian ini merupakan pengembangan dan penggabungan dari kesenian Jathilan Ponorogo dan Tayub Semarangan.[1][2]"
+    },
+    {
+      "doc_id": "JATIM_1299",
+      "title": "Banyuwangi Regency",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Banyuwangi Regency (Javanese: ꦏꦧꦸꦥꦠꦺꦤ꧀ꦧꦚꦸꦮꦔꦶ, Pegon: كابوڤاتَين باۑوواڠي, romanized: Kabupatèn Banyuwangi) is a regency of East Java province in Indonesia. This regency also known as the sun rise of Java because it is lo"
+    },
+    {
+      "doc_id": "JATIM_1317",
+      "title": "Cheng Ho Mosque (Banyuwangi)",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Muhammad Cheng Ho Mosque Banyuwangi (Indonesian: Masjid Muhammad Cheng Ho Banyuwangi) is a mosque located in Banyuwangi Regency, East Java, Indonesia. The mosque incorporates architectural elements associated with Chines"
+    },
+    {
+      "doc_id": "JATIM_0152",
+      "title": "Pantai Teluk Biru",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Pantai Teluk Biru atau Blue Bay adalah salah satu destinasi wisata yang berlokasi di Sengrong, Purworejo, Taman Nasional Alas Purwo, Kalipait, Muncar, Kabupaten Banyuwangi, Jawa Timur. Lokasinya cukup jauh dari pusat Kot"
+    },
+    {
+      "doc_id": "JATIM_0176",
+      "title": "Kampung Aren",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Kampung Aren Simacan (secara umum sering dirujuk dan menjadi representasi utama dari tata kelola Kampung Aren di Indonesia) adalah sebuah kawasan sentra penghasil gula aren organik, agrowisata, sekaligus area penyangga e"
+    },
+    {
+      "doc_id": "JATIM_0222",
+      "title": "Omahseum",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Omahseum adalah museum yang terletak di Banyuwangi, Jawa Timur, Indonesia. Lokasi tepatnya berada di Jalan Widuri, No. 21, Kelurahan Banjarsari, Kecamatan Glagah, Kabupaten Banyuwangi. Lokasi tersebut merupakan lokasi st"
+    }
+  ],
+  "Q15": [
+    {
+      "doc_id": "JATIM_0020",
+      "title": "Tumpak Sewu Waterfall",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 11.5,
+      "relevance": 2,
+      "snippet": "Tumpak Sewu, also known as Coban Sewu, is a tiered waterfall that is located between the Pronojiwo District, Lumajang Regency, and the Ampelgading District, Malang Regency, in East Java, Indonesia. The waterfall is overs"
+    },
+    {
+      "doc_id": "JATIM_0019",
+      "title": "Air Terjun Tumpak Sewu",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Air Terjun Tumpak Sewu atau disebut juga Coban Sewu adalah air terjun yang terletak di perbatasan Kabupaten Lumajang dengan Kabupaten Malang, Provinsi Jawa Timur. Air terjun dengan ketinggian sekitar 120 meter memiliki v"
+    },
+    {
+      "doc_id": "JATIM_0206",
+      "title": "Sedudo Waterfall",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Sedudo waterfall is situated in the Ngliman village, Sawahan district, within Nganjuk Regency, East Java, Indonesia. The waterfall is located some 30 km south of the district's capital, Nganjuk, and lies at an altitude o"
+    },
+    {
+      "doc_id": "JATIM_0375",
+      "title": "Gunung Sewu Geopark",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "Gunung Sewu Geopark or Sewu Mountains (Indonesian: Pegunungan Sewu) is a series of mountains stretching along the southern coast of Gunung Kidul Regency and Wonogiri Regency of Central Java, to Pacitan Regency of East Ja"
+    },
+    {
+      "doc_id": "JATIM_0374",
+      "title": "Pegunungan Sewu",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Pegunungan Sewu atau Pegunungan Kidul adalah nama untuk deretan pegunungan yang terbentang memanjang di sepanjang pantai selatan Gunungkidul (Daerah Istimewa Yogyakarta), Wonogiri (Jawa Tengah), hingga Tulungagung (Jawa "
+    },
+    {
+      "doc_id": "JATIM_002",
+      "title": "Mount Bromo",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Mount Bromo is an active volcano and famous tourist destination in East Java, Indonesia, renowned for sunrise viewpoints overlooking the Tengger caldera and Sea of Sand."
+    },
+    {
+      "doc_id": "JATIM_004",
+      "title": "Ijen Crater",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Ijen Crater in East Java features a turquoise acidic volcanic lake and is one of the few places in the world where visitors can witness electric blue flames at night."
+    },
+    {
+      "doc_id": "JATIM_006",
+      "title": "Baluran National Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Baluran National Park in Situbondo, East Java is nicknamed Little Africa in Java due to its expansive Bekol savanna and wildlife including wild banteng and deer."
+    },
+    {
+      "doc_id": "JATIM_0036",
+      "title": "Jawa Timur Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Jawa Timur Park, commonly known as Jatim Park, East Java Park, Eastern Java Park, or JTP, is a complex of recreational and learning parks located in Batu, East Java, Indonesia. The complex has 3 parks, Jatim Park 1, Jati"
+    },
+    {
+      "doc_id": "JATIM_0038",
+      "title": "Jabung",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Jabung is a 14th-century Buddhist temple dated from Majapahit era, located in the Jabung Sisir village (desa), Paiton area, Probolinggo district, East Java, Indonesia. The temple is made from red brick measuring 16.20 me"
+    },
+    {
+      "doc_id": "JATIM_0045",
+      "title": "Gua Tetes",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 2.5,
+      "relevance": 1,
+      "snippet": "Wisata Goa Tetes atau Air Terjun Goa Tetes-Indonesia merupakan pariwisata di Indonesia gabungan antara wisata air terjun dan goa yang menarik untuk dikunjungi. Sebenarnya Goa Tetes telah dibuka sebagai tempat wisata Luma"
+    },
+    {
+      "doc_id": "JATIM_0047",
+      "title": "Cemoro Lawang",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "The Cemoro Lawang (also known as Cemorolawang, Cemora Lawang, or Cemara Lawang) is a very small hamlet northeast of Mount Bromo (East Java), Indonesia with an altitude of 2,217 meters above sea level. Administratively, t"
+    }
+  ],
+  "Q16": [
+    {
+      "doc_id": "JATIM_0231",
+      "title": "Bondowoso Rail and Train Museum",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "The Bondowoso Rail and Train Museum, (Indonesian: Museum Kereta Api Bondowoso, lit. 'Bondowoso Railway Museum') is a museum located in the town of Bondowoso, Bondowoso Regency in East Java, Indonesia. The museum is locat"
+    },
+    {
+      "doc_id": "JATIM_1310",
+      "title": "Sura and Baya Statue",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Sura and Baya Statue (Indonesian: Patung Sura dan Baya; Javanese: ꦥꦠꦸꦁꦱꦸꦫꦭꦤ꧀ꦧꦪ, romanized: Patung Sura lan Baya) are one of the most famous icons of the city of Surabaya in East Java, Indonesia. The statue consists of tw"
+    },
+    {
+      "doc_id": "JATIM_0365",
+      "title": "Mount Penanggungan",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Mount Penanggungan (Indonesian: Gunung Penanggungan, literally \"Mount of the Suspension\" or \"Burden-Bearing Mountain\") is a small stratovolcano, immediately north of the Arjuno-Welirang volcanic complex in East Java prov"
+    },
+    {
+      "doc_id": "JATIM_0666",
+      "title": "Sumenep Regency",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Sumenep, officially the Sumenep Regency, was previously known as Samanap or Zamanap in English, is a regency of the East Java province, Indonesia. It covers a land area of 2,093.50 square kilometres (808.30 sq mi) and ha"
+    },
+    {
+      "doc_id": "JATIM_1321",
+      "title": "Iyang-Argapura",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "Iyang-Argapura or Mount Argopuro is a massive volcanic complex that dominates the landscape between Mount Raung and Mount Lamongan in East Java, Indonesia. Valleys up to 1,000 m deep dissect the strongly eroded Iyang vol"
+    },
+    {
+      "doc_id": "JATIM_002",
+      "title": "Mount Bromo",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Mount Bromo is an active volcano and famous tourist destination in East Java, Indonesia, renowned for sunrise viewpoints overlooking the Tengger caldera and Sea of Sand."
+    },
+    {
+      "doc_id": "JATIM_004",
+      "title": "Ijen Crater",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Ijen Crater in East Java features a turquoise acidic volcanic lake and is one of the few places in the world where visitors can witness electric blue flames at night."
+    },
+    {
+      "doc_id": "JATIM_006",
+      "title": "Baluran National Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Baluran National Park in Situbondo, East Java is nicknamed Little Africa in Java due to its expansive Bekol savanna and wildlife including wild banteng and deer."
+    },
+    {
+      "doc_id": "JATIM_0020",
+      "title": "Tumpak Sewu Waterfall",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Tumpak Sewu, also known as Coban Sewu, is a tiered waterfall that is located between the Pronojiwo District, Lumajang Regency, and the Ampelgading District, Malang Regency, in East Java, Indonesia. The waterfall is overs"
+    },
+    {
+      "doc_id": "JATIM_0036",
+      "title": "Jawa Timur Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Jawa Timur Park, commonly known as Jatim Park, East Java Park, Eastern Java Park, or JTP, is a complex of recreational and learning parks located in Batu, East Java, Indonesia. The complex has 3 parks, Jatim Park 1, Jati"
+    },
+    {
+      "doc_id": "JATIM_0047",
+      "title": "Cemoro Lawang",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "The Cemoro Lawang (also known as Cemorolawang, Cemora Lawang, or Cemara Lawang) is a very small hamlet northeast of Mount Bromo (East Java), Indonesia with an altitude of 2,217 meters above sea level. Administratively, t"
+    },
+    {
+      "doc_id": "JATIM_0058",
+      "title": "Purwodadi Botanical Garden",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Purwodadi Botanic Garden is a research centre in Purwodadi, Pasuruan, East Java, Indonesia. It has an area of 85 hectares (210 acres) and more than 10,000 types of trees and many plant collections. Callus cultures of Aga"
+    }
+  ],
+  "Q17": [
+    {
+      "doc_id": "JATIM_006",
+      "title": "Baluran National Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 10.5,
+      "relevance": 2,
+      "snippet": "Baluran National Park in Situbondo, East Java is nicknamed Little Africa in Java due to its expansive Bekol savanna and wildlife including wild banteng and deer."
+    },
+    {
+      "doc_id": "JATIM_1122",
+      "title": "Bromo Tengger Semeru National Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 8.5,
+      "relevance": 1,
+      "snippet": "Bromo Tengger Semeru National Park (Indonesian: Taman Nasional Bromo Tengger Semeru; abbreviated as TNBTS) is a national park located in East Java, Indonesia, to the east of Malang, to the west of Lumajang, to the south "
+    },
+    {
+      "doc_id": "JATIM_1297",
+      "title": "Alas Purwo National Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 8.5,
+      "relevance": 1,
+      "snippet": "Alas Purwo National Park is situated at Tegaldlimo, Banyuwangi Regency, on the Blambangan Peninsula at the southeastern tip of East Java province. The park is famous for its wild Banteng and surfing location at Grajagan "
+    },
+    {
+      "doc_id": "JATIM_1305",
+      "title": "Meru Betiri National Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 8.5,
+      "relevance": 1,
+      "snippet": "Meru Betiri National Park is a national park in the province of East Java, Indonesia, extending over an area of 580 km2 (220 sq mi) of which a small part of 8.45 km2 (3.26 sq mi) is marine. The beaches of the park provid"
+    },
+    {
+      "doc_id": "JATIM_0036",
+      "title": "Jawa Timur Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 0,
+      "snippet": "Jawa Timur Park, commonly known as Jatim Park, East Java Park, Eastern Java Park, or JTP, is a complex of recreational and learning parks located in Batu, East Java, Indonesia. The complex has 3 parks, Jatim Park 1, Jati"
+    },
+    {
+      "doc_id": "JATIM_0082",
+      "title": "G-Land",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "G-Land, also known as Plengkung Beach, is an internationally renowned surf break on Grajagan Bay, Banyuwangi, Alas Purwo National Park, East Java, Indonesia, about half a day by road from the popular tourist destinations"
+    },
+    {
+      "doc_id": "JATIM_0329",
+      "title": "Mount Batok",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Mount Batok is a cinder cone located in East Java, Indonesia. This volcano has an elevation of 2,440 metres (8,005 ft) above sea level, and is located between four regencies: Probolinggo Regency, Pasuruan Regency, Lumaja"
+    },
+    {
+      "doc_id": "JATIM_0492",
+      "title": "Ranu Kumbolo",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Ranu Kumbolo (Indonesian: Danau Kumbolo) is a mountainous lake located in Bromo Tengger Semeru National Park, East Java, Indonesia. The lake is part of the easiest route from Ranu Pani to Mount Semeru Peak."
+    },
+    {
+      "doc_id": "JATIM_0494",
+      "title": "Ranu Pani",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Ranu Pani or Ranupani is a volcanic lake in Ranu Pani Village, Senduro District, Lumajang Regency, East Java. Ranu Pani is part of the Bromo Tengger Semeru National Park (TNBTS). Initially, the area of Ranu Pani was arou"
+    },
+    {
+      "doc_id": "JATIM_0531",
+      "title": "Ranu Tompe",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Ranu Tompe is a mountain lake located in Bromo Tengger Semeru National Park, East Java, Indonesia. Geographically, Ranu Tompe is isolated and far from human access. Ranu Tompe is only known from satellite images and maps"
+    },
+    {
+      "doc_id": "JATIM_1312",
+      "title": "Yadnya Kasada",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Yadnya Kasada, also known as Kesodo, is a traditional Hindu ritual of the Tenggerese people, an ethnic subgroup of the Javanese. The ritual serves as a way of expressing appreciation to their gods, whom they believe have"
+    },
+    {
+      "doc_id": "JATIM_0035",
+      "title": "Jatim Park",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Jawa Timur Park adalah sebuah tempat rekreasi dan taman belajar yang terdapat di Kota Batu, Jawa Timur. Objek wisata ini berada sekitar 20 km barat Kota Malang, dan kini menjadi salah satu icon wisata Jawa Timur. Objek w"
+    }
+  ],
+  "Q18": [
+    {
+      "doc_id": "JATIM_008",
+      "title": "Rawon Beef Soup",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 12.5,
+      "relevance": 2,
+      "snippet": "Rawon is a traditional East Javanese beef soup characterized by its rich dark broth flavored with keluak nuts, typically served with steamed rice, bean sprouts, and salted egg."
+    },
+    {
+      "doc_id": "JATIM_007",
+      "title": "Rawon",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 4.5,
+      "relevance": 2,
+      "snippet": "Rawon adalah masakan khas Jawa Timur berupa sup daging sapi berkuah hitam pekat yang menggunakan keluak sebagai bumbu utama dan disajikan bersama tauge pendek serta telur asin."
+    },
+    {
+      "doc_id": "JATIM_1244",
+      "title": "Rujak soto",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Rujak soto is an Indonesian traditional salad made up of unique blend between beef soto and rujak cingur. A local speciality in which the vegetables (water spinach and bean sprouts) rujak served with lontong rice cake in"
+    },
+    {
+      "doc_id": "JATIM_1268",
+      "title": "Tahu campur",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Tahu campur, literally meaning \"mixed tofu\" in Javanese language and broader Indonesian language, is an East Javanese tofu dish. The dish consists of sliced tahu goreng (fried tofu), lontong (rice cakes), lentho (fried b"
+    },
+    {
+      "doc_id": "JATIM_1251",
+      "title": "Rawon Nguling",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Rawon Nguling merupakan masakan rawon yang berasal dari daerah Nguling Pasuruan. Namun lokasi tepatnya berada di Desa Wringinanom Kec. Tongas Kab. Probolinggo, Probolinggo. Masakan ini sangat populer di Probolinggo sehin"
+    },
+    {
+      "doc_id": "JATIM_1260",
+      "title": "Pecel Rawon",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Pecel Rawon adalah hidangan khas Banyuwangi yang menggabungkan dua kuliner menjadi satu, yaitu pecel dan rawon. Pecel rawon telah tercatat sebagai Pengetahuan Tradisional (PT) asli Bumi Blambangan. Pecel adalah sayuran r"
+    },
+    {
+      "doc_id": "JATIM_0571",
+      "title": "Madurese cuisine",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 3,
+      "relevance": 0,
+      "snippet": "Madurese cuisine is the culinary tradition of the Madurese people from Madura Island in Indonesia. This cuisine is particularly well-known in the neighboring areas of East Java, as well as on the south coast of Kalimanta"
+    },
+    {
+      "doc_id": "JATIM_1119",
+      "title": "Arem-arem",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Arem-arem is an Indonesian-Javanese compressed rice cake in the form of a cylinder wrapped inside a banana leaf, filled with diced vegetables, tempeh, or oncom, and eaten as a snack. It is sometimes also filled with minc"
+    },
+    {
+      "doc_id": "JATIM_1156",
+      "title": "Ayam penyet",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Ayam penyet (Javanese for squeezed fried chicken) is an Indonesian - more precisely East Javanese cuisine - fried chicken dish consisting of fried chicken that is squeezed with the pestle against the mortar to make it so"
+    },
+    {
+      "doc_id": "JATIM_1167",
+      "title": "Gethuk",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Gethuk is an Indonesian-Javanese dish made from cassava. The cassava is peeled, boiled, and mashed. Then it is mixed with grated coconut, sugar and small amounts of salt. Sugar can also be replaced with palm sugar to giv"
+    },
+    {
+      "doc_id": "JATIM_1197",
+      "title": "Lontong balap",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Lontong balap (lit. racing rice cake) (Javanese: ꦭꦺꦴꦤ꧀ꦛꦺꦴꦁꦧꦭꦥ꧀, romanized: lonthong balap) is an Indonesian traditional rice dish, well known in Javanese cuisine, made of lontong (pressed rice cake), tauge (bean sprouts)"
+    },
+    {
+      "doc_id": "JATIM_1202",
+      "title": "Madumongso",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 2.5,
+      "relevance": 0,
+      "snippet": "Madumongso or madumangsa is a Javanese snack made from black sticky rice as the main ingredient. The sweet flavour is a result of fermenting black sticky rice into tapai and then it is cooked to become dodol. Madumongso "
+    }
+  ],
+  "Q19": [
+    {
+      "doc_id": "JATIM_010",
+      "title": "Rujak Cingur Surabaya",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 12.5,
+      "relevance": 2,
+      "snippet": "Rujak cingur is an iconic Surabaya dish combining boiled beef snout slices with tropical fruits, vegetables, tofu, tempeh, and a savory black shrimp paste sauce called petis."
+    },
+    {
+      "doc_id": "JATIM_009",
+      "title": "Rujak Cingur",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 2,
+      "snippet": "Rujak cingur adalah makanan tradisional khas Surabaya yang memadukan irisan cingur atau moncong sapi rebus dengan buah, sayuran, tempe, tahu, dan bumbu petis udang."
+    },
+    {
+      "doc_id": "JATIM_1245",
+      "title": "Rujak petis",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 8.5,
+      "relevance": 1,
+      "snippet": "Rujak petis (carakan: ꦫꦸꦗꦏ꧀ꦥꦼꦠꦶꦱ꧀) sering pula hanya disebut sebagai rujak adalah salah satu makanan tradisional varian Rujak berasal dari wilayah Surabaya, Gresik, Mojokerto, Jombang, dan sekitarnya yang mudah ditemukan"
+    },
+    {
+      "doc_id": "JATIM_1244",
+      "title": "Rujak soto",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Rujak soto is an Indonesian traditional salad made up of unique blend between beef soto and rujak cingur. A local speciality in which the vegetables (water spinach and bean sprouts) rujak served with lontong rice cake in"
+    },
+    {
+      "doc_id": "JATIM_1197",
+      "title": "Lontong balap",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 1,
+      "snippet": "Lontong balap (lit. racing rice cake) (Javanese: ꦭꦺꦴꦤ꧀ꦛꦺꦴꦁꦧꦭꦥ꧀, romanized: lonthong balap) is an Indonesian traditional rice dish, well known in Javanese cuisine, made of lontong (pressed rice cake), tauge (bean sprouts)"
+    },
+    {
+      "doc_id": "JATIM_1268",
+      "title": "Tahu campur",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 4.5,
+      "relevance": 0,
+      "snippet": "Tahu campur, literally meaning \"mixed tofu\" in Javanese language and broader Indonesian language, is an East Javanese tofu dish. The dish consists of sliced tahu goreng (fried tofu), lontong (rice cakes), lentho (fried b"
+    },
+    {
+      "doc_id": "JATIM_1152",
+      "title": "Bakwan surabaya",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Bakwan surabaya adalah salah satu makanan khas Kota Surabaya, Jawa Timur, yang mirip dengan Bakso Malang. Makanan yang merupakan hasil asimilasi dengan makanan khas Tiongkok ini berbahan utama daging kambing. Seporsi bak"
+    },
+    {
+      "doc_id": "JATIM_1156",
+      "title": "Ayam penyet",
+      "category": "kuliner",
+      "lang": "en",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Ayam penyet (Javanese for squeezed fried chicken) is an Indonesian - more precisely East Javanese cuisine - fried chicken dish consisting of fried chicken that is squeezed with the pestle against the mortar to make it so"
+    },
+    {
+      "doc_id": "JATIM_1243",
+      "title": "Rujak soto",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 1,
+      "snippet": "Rujak soto adalah masakan khas Kabupaten Banyuwangi, Jawa Timur. Masakan ini merupakan paduan unik antara rujak sayur dengan soto, bisa soto daging (daging sapi) atau soto babat. Bahkan ada juga yang memadukan dengan sot"
+    },
+    {
+      "doc_id": "JATIM_1254",
+      "title": "Rujak gobet",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 3.5,
+      "relevance": 0,
+      "snippet": "Rujak gobet adalah sebuah jenis rujak khas Malang yang terbuat dari berbagai macam buah-buahan yang diserut halus dan direndam dalam kuah bumbu pedas, manis, dan gurih. Rujak tersebut berisi buah lokal seperti kedondong,"
+    },
+    {
+      "doc_id": "JATIM_0207",
+      "title": "Kebun Binatang Surabaya",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 3,
+      "relevance": 0,
+      "snippet": "Kebun Binatang Surabaya (Dialek Arekan: Kebon Binatang Suroboyo, disingkat KBS) adalah salah satu kebun binatang yang populer di Indonesia dan terletak di Surabaya. KBS merupakan kebun binatang yang pernah terlengkap se-"
+    },
+    {
+      "doc_id": "JATIM_0208",
+      "title": "Surabaya Zoo",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 3,
+      "relevance": 0,
+      "snippet": "Surabaya Zoo (Indonesian: Kebun Binatang Surabaya; sometimes abbreviated as KBS and Bonbin), is a 15-hectare (37-acre) zoo located in the city of Surabaya in East Java."
+    }
+  ],
+  "Q20": [
+    {
+      "doc_id": "JATIM_1246",
+      "title": "Pudak (makanan)",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 7.5,
+      "relevance": 2,
+      "snippet": "Pudak merupakan makanan tradisional khas dari Gresik, Jawa Timur. Kudapan ini terbuat dari campuran bahan-bahan sederhana seperti tepung beras, santan, dan pemanis yang berasal dari gula pasir atau gula aren. Sifatnya ya"
+    },
+    {
+      "doc_id": "JATIM_1207",
+      "title": "Mendut (makanan)",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 1,
+      "snippet": "Mendut (mêndut) adalah penganan, dibuat dari adonan tepung ketan dan santan, dibentuk bola-bola kecil, diisi dengan unti kemudian dibungkus daun pisang dan dikukus. Tekstur kue mendut terasa kenyal, mirip dengan klepon k"
+    },
+    {
+      "doc_id": "JATIM_1263",
+      "title": "Semanggi (makanan)",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 6.5,
+      "relevance": 2,
+      "snippet": "Semanggi atau Pecel Semanggi adalah sejenis makanan khas Surabaya, Jawa Timur, dibuat dari daun semanggi yang dikukus dan kemudian dinikmati dengan sambal pedas yang nikmat. Semanggi juga dapat dihidangkan dengan kecamba"
+    },
+    {
+      "doc_id": "JATIM_0036",
+      "title": "Jawa Timur Park",
+      "category": "wisata",
+      "lang": "en",
+      "match_score": 6,
+      "relevance": 0,
+      "snippet": "Jawa Timur Park, commonly known as Jatim Park, East Java Park, Eastern Java Park, or JTP, is a complex of recreational and learning parks located in Batu, East Java, Indonesia. The complex has 3 parks, Jatim Park 1, Jati"
+    },
+    {
+      "doc_id": "JATIM_0107",
+      "title": "The Grand Taman Safari Prigen Jawa Timur",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6,
+      "relevance": 0,
+      "snippet": "The Grand Taman Safari Prigen Jawa Timur adalah salah satu safari park terluas di Asia, yang terletak di lereng Gunung Arjuno, Kecamatan Prigen, Kabupaten Pasuruan, Jawa Timur. Memiliki berbagai macam spesies hewan dan a"
+    },
+    {
+      "doc_id": "JATIM_0341",
+      "title": "Gunung di Jawa Timur",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6,
+      "relevance": 0,
+      "snippet": "Gunung di Jawa Timur adalah gunung-gunung yang terdapat di wilayah Jawa Timur. Jenis gunung di Jawa Timur berdasarkan keaktifan gunung dalam melakukan letusan gunung api, yaitu gunung berapi tidur dan gunung berapi aktif"
+    },
+    {
+      "doc_id": "JATIM_0382",
+      "title": "Gunung Merapi (Jawa Timur)",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6,
+      "relevance": 0,
+      "snippet": "Gunung Merapi (2.799 meter dpl) adalah gunung api (istirahat) yang terletak di Jawa Timur, Indonesia. Posisinya berada di Kabupaten Banyuwangi dan merupakan salah satu gunung yang berada dalam kawasan Pegunungan Ijen. Pu"
+    },
+    {
+      "doc_id": "JATIM_1136",
+      "title": "Dinas Kehutanan Provinsi Jawa Timur",
+      "category": "wisata",
+      "lang": "id",
+      "match_score": 6,
+      "relevance": 0,
+      "snippet": "Dinas Kehutanan Provinsi Jawa Timur sebagai salah satu unsur pelaksana otonomi daerah Pemerintah Provinsi Jawa Timur dipimpin oleh Kepala Dinas Kehutanan yang berada di bawah dan bertanggung jawab kepada Gubernur Jawa Ti"
+    },
+    {
+      "doc_id": "JATIM_1118",
+      "title": "Arem-arem",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Arem-arem (arěm-arěm) dikenal juga sebagai lontong isi adalah penganan berupa nasi yang berisi sayuran atau sambal goreng, kemudian dibungkus dengan daun pisang. Arem-arem merupakan penganan tradisional khas Jawa yang po"
+    },
+    {
+      "doc_id": "JATIM_1125",
+      "title": "Ampyang",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 1,
+      "snippet": "Ampyang adalah penganan tradisional khas Jawa yang terbuat dari kacang tanah yang dibaluri adonan gula jawa. Pengananan ini berasal dari Daerah Istimewa Yogyakarta, tersebar ke berbagai daerah di Pulau Jawa. Ampyang popu"
+    },
+    {
+      "doc_id": "JATIM_1129",
+      "title": "Angsle",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 2,
+      "snippet": "Angsle (id ) atau wedang angsle adalah makanan khas Jawa Timur yang menyerupai kolak. Penjual angsle tradisional dulu berkeliling kampung hanya pada malam hari, karena angsle yang hangat pas disajikan saat malam hari ata"
+    },
+    {
+      "doc_id": "JATIM_1157",
+      "title": "Ayam lodho",
+      "category": "kuliner",
+      "lang": "id",
+      "match_score": 5.5,
+      "relevance": 2,
+      "snippet": "Ayam lodho adalah salah satu hidangan dari daging ayam yang berasal dari daerah Tulungagung dan Trenggalek di provinsi Jawa Timur, Indonesia. Hidangan ini adalah hidangan tradisional yang dikonsumsi sehari-hari dan digun"
+    }
+  ]
+}

@@ -59,7 +59,7 @@
     "lang": "id",
     "relevant": {
       "JATIM_011": 2,
-      "JATIM_097": 1
+      "JATIM_099": 1
     }
   },
   {
@@ -67,8 +67,7 @@
     "query": "bakso tahu pangsit malang",
     "lang": "id",
     "relevant": {
-      "JATIM_012": 2,
-      "JATIM_098": 1
+      "JATIM_012": 2
     }
   },
   {
@@ -94,8 +93,8 @@
     "query": "gunung tertinggi pulau jawa pendakian",
     "lang": "id",
     "relevant": {
-      "JATIM_013": 2,
-      "JATIM_014": 1
+      "JATIM_370": 2,
+      "JATIM_371": 1
     }
   },
   {
@@ -103,8 +102,8 @@
     "query": "highest mountain java island hiking",
     "lang": "en",
     "relevant": {
-      "JATIM_014": 2,
-      "JATIM_013": 1
+      "JATIM_371": 2,
+      "JATIM_370": 1
     }
   },
   {
@@ -112,8 +111,8 @@
     "query": "air terjun tirai lumajang malang",
     "lang": "id",
     "relevant": {
-      "JATIM_015": 2,
-      "JATIM_016": 1
+      "JATIM_019": 2,
+      "JATIM_020": 1
     }
   },
   {
@@ -121,8 +120,8 @@
     "query": "curtain waterfall lumajang east java",
     "lang": "en",
     "relevant": {
-      "JATIM_016": 2,
-      "JATIM_015": 1
+      "JATIM_020": 2,
+      "JATIM_019": 1
     }
   },
   {
@@ -130,8 +129,8 @@
     "query": "pantai ombak besar berselancar banyuwangi",
     "lang": "id",
     "relevant": {
-      "JATIM_021": 2,
-      "JATIM_022": 1
+      "JATIM_081": 2,
+      "JATIM_082": 1
     }
   },
   {
@@ -139,8 +138,8 @@
     "query": "surfing big waves alas purwo banyuwangi",
     "lang": "en",
     "relevant": {
-      "JATIM_022": 2,
-      "JATIM_021": 1
+      "JATIM_082": 2,
+      "JATIM_081": 1
     }
   },
   {
@@ -148,8 +147,7 @@
     "query": "danau pegunungan lereng gunung lawu magetan",
     "lang": "id",
     "relevant": {
-      "JATIM_027": 2,
-      "JATIM_028": 1
+      "JATIM_515": 2
     }
   },
   {
@@ -157,8 +155,9 @@
     "query": "situs sejarah kerajaan majapahit trowulan",
     "lang": "id",
     "relevant": {
-      "JATIM_037": 2,
-      "JATIM_038": 1
+      "JATIM_273": 2,
+      "JATIM_274": 1,
+      "JATIM_400": 1
     }
   },
   {
@@ -166,8 +165,8 @@
     "query": "nasi sayuran sambal kacang pedas banyuwangi",
     "lang": "id",
     "relevant": {
-      "JATIM_073": 2,
-      "JATIM_074": 1
+      "JATIM_019": 2,
+      "JATIM_020": 1
     }
   },
   {
@@ -175,8 +174,7 @@
     "query": "fried duck young mango sambal bangkalan",
     "lang": "en",
     "relevant": {
-      "JATIM_078": 2,
-      "JATIM_077": 1
+      "JATIM_1211": 2
     }
   }
 ]

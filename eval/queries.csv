@@ -1,20 +1,21 @@
-query_id,query,query_lang,type,keterangan
-Q01,tempat melihat matahari terbit di gunung,id,cross-lingual,"Dok relevan ID + EN; 'sunrise' di EN tidak cocok secara leksikal"
-Q02,sunrise viewpoint volcano East Java,en,cross-lingual,"Kebalikan Q01"
-Q03,fenomena api biru,id,cross-lingual,"ID: 'api biru'; EN: 'electric blue flames'"
-Q04,electric blue flames at night,en,cross-lingual,"Kebalikan Q03"
-Q05,savana dan satwa liar,id,cross-lingual,"Baluran"
-Q06,national park with savanna and banteng,en,cross-lingual,"Baluran; 'banteng' dibagi kedua bahasa"
-Q07,sup daging sapi berkuah hitam,id,cross-lingual,"Rawon; bakso = relevan sebagian"
-Q08,traditional beef soup,en,cross-lingual,"Rawon; bakso = relevan sebagian"
-Q09,makanan khas Surabaya,id,multi-relevan,"Rawon + rujak cingur, ID & EN"
-Q10,Surabaya traditional dish,en,multi-relevan,"Kebalikan Q09"
-Q11,hidangan dengan bumbu petis,id,cross-lingual,"Rujak cingur ID & EN"
-Q12,chicken soup with yellow broth,en,cross-lingual-tanpa-pasangan,"Soto Lamongan hanya ada versi ID (tidak ada dok EN)"
-Q13,bakso Malang,id,monolingual,"Kueri mudah untuk BM25"
-Q14,meatball soup Malang,en,cross-lingual-tanpa-pasangan,"Bakso hanya versi ID; 'Malang' juga muncul di region Bromo (distraktor)"
-Q15,danau kawah asam,id,cross-lingual,"Ijen ID & EN"
-Q16,wildlife safari Java,en,cross-lingual,"Baluran: 'Little Africa in Java'"
-Q17,wisata alam Jawa Timur,id,kategori-luas,"Semua dok wisata relevan sebagian"
-Q18,East Java culinary food,en,kategori-luas,"Semua dok kuliner relevan sebagian"
-Q19,pantai di Bali,id,di-luar-cakupan,"Tidak ada dok relevan; dipakai untuk analisis ambang skor"
+query_id,type,query,lang,category
+Q01,id/wisata,pemandangan matahari terbit gunung bromo,id,wisata
+Q02,id/wisata,fenomena api biru kawah ijen banyuwangi,id,wisata
+Q03,id/wisata,air terjun tumpak sewu coban sewu lumajang malang,id,wisata
+Q04,id/wisata,pantai pasir putih selatan malang blitar,id,wisata
+Q05,id/wisata,savana taman nasional baluran situbondo,id,wisata
+Q06,id/wisata,peninggalan kerajaan majapahit candi gapura trowulan,id,wisata
+Q07,id/wisata,monumen tugu pahlawan sejarah surabaya,id,wisata
+Q08,id/wisata,museum wisata edukasi keluarga batu malang,id,wisata
+Q09,id/wisata,taman kota ruang terbuka hijau surabaya kediri,id,wisata
+Q10,id/kuliner,rawon kuah hitam keluak surabaya jawa timur,id,kuliner
+Q11,id/kuliner,rujak cingur bumbu petis khas surabaya,id,kuliner
+Q12,id/kuliner,soto lamongan bubuk koya bakso malang,id,kuliner
+Q13,en/wisata,Mount Bromo sunrise Tengger caldera East Java,en,wisata
+Q14,en/wisata,Ijen Crater blue fire volcanic lake Banyuwangi,en,wisata
+Q15,en/wisata,Tumpak Sewu waterfall East Java,en,wisata
+Q16,en/wisata,historical monuments and museums in East Java,en,wisata
+Q17,en/wisata,national park wildlife savanna East Java,en,wisata
+Q18,en/kuliner,Rawon East Javanese beef soup keluak,en,kuliner
+Q19,en/kuliner,Rujak Cingur Surabaya petis shrimp paste,en,kuliner
+Q20,id/kuliner,makanan tradisional khas jawa timur,id,kuliner

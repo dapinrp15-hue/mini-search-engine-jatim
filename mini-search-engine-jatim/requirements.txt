@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+PySastrawi            # stemmer Bahasa Indonesia (opsional)
+sentence-transformers # Minggu 3, dense retrieval
+faiss-cpu             # indeks vektor (untuk korpus lebih besar)
+# dense: gunakan Python 3.11/3.12 atau Colab

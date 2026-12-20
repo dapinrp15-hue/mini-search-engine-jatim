@@ -1,0 +1,23 @@
+qid  type                             P@5   R@5   MRR  nDCG@5
+Q01  cross-lingual                   0.20  0.50  1.00    0.61
+Q02  cross-lingual                   0.20  0.50  1.00    0.61
+Q03  cross-lingual                   0.20  0.50  1.00    0.61
+Q04  cross-lingual                   0.40  1.00  1.00    1.00
+Q05  cross-lingual                   0.20  0.50  1.00    0.61
+Q06  cross-lingual                   0.40  1.00  1.00    1.00
+Q07  cross-lingual                   0.40  0.67  1.00    0.67
+Q08  cross-lingual                   0.20  0.33  1.00    0.56
+Q09  multi-relevan                   0.60  0.75  1.00    0.79
+Q10  multi-relevan                   0.60  0.75  1.00    0.83
+Q11  cross-lingual                   0.40  1.00  1.00    0.88
+Q12  cross-lingual-tanpa-pasangan    0.00  0.00  0.00    0.00
+Q13  monolingual                     0.20  1.00  1.00    1.00
+Q14  cross-lingual-tanpa-pasangan    0.20  1.00  1.00    1.00
+Q15  cross-lingual                   0.20  0.50  1.00    0.61
+Q16  cross-lingual                   0.40  1.00  1.00    0.88
+Q17  kategori-luas                   0.20  0.17  1.00    0.34
+Q18  kategori-luas                   0.20  0.17  0.20    0.13
+-------------------------------------------------------------
+MEAN  P@5=0.289 R@5=0.630 MRR=0.900 MAP=0.589 nDCG@5=0.674
+
+Kueri tanpa hasil (skor 0 semua): ['Q19']

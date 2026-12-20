@@ -1,0 +1,3 @@
+# Regex nama kategori yang dibuang saat preprocess (satu baris; baris berawalan # diabaikan).
+# Pasangan bahasa lain dari dokumen yang dibuang ikut terbuang.
+Tokoh|Pemain|players|Perguruan|Bupati|Bahasa Madura|Sejarah Madura|Sejarah Sumenep|Adipati|People from|F\.C\.|football|^(Pamekasan|Sumenep|Sampang|Bangkalan) Regency$|^Kabupaten (Sumenep|Sampang|Pamekasan|Bangkalan)$|Bandar udara

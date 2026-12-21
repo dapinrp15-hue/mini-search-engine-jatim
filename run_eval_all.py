@@ -32,11 +32,11 @@ def main():
         rows = evaluate(run, qrels, queries, k=5)
         print(
             f"{mode:10} "
-            f"{mean(rows, 'P@5'):7.3f} "
-            f"{mean(rows, 'R@5'):7.3f} "
-            f"{mean(rows, 'MRR'):7.3f} "
-            f"{mean(rows, 'AP'):7.3f} "
-            f"{mean(rows, 'nDCG@5'):8.3f} "
+            f"{mean(rows, 'P@5'):7.3f} " #ketepatan
+            f"{mean(rows, 'R@5'):7.3f} " #banyak dokumen relevan
+            f"{mean(rows, 'MRR'):7.3f} " #kecepatan jawaban
+            f"{mean(rows, 'AP'):7.3f} " #ketepatan letak
+            f"{mean(rows, 'nDCG@5'):8.3f} " #kualitas
             f"{elapsed_ms:9.2f} "
             f"{peak_mb:8.2f}"
         )

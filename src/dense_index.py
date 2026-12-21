@@ -1,9 +1,10 @@
+import hashlib
 import json
 from pathlib import Path
 
 import numpy as np
 
-DEFAULT_MODEL = "paraphrase-multilingual-MiniLM-L12-v2"
+DEFAULT_MODEL = "intfloat/multilingual-e5-small" 
 
 
 class DenseIndex:
@@ -22,6 +23,7 @@ class DenseIndex:
         return self
 
     def score(self, query: str) -> np.ndarray:
+        query = query.strip()
         q_text = "query: " + query if self.is_e5 else query
         q = self.model.encode([q_text], normalize_embeddings=True)
         return (self.emb @ q.T).ravel()
@@ -33,15 +35,19 @@ class DenseIndex:
         idx = cls(model_name)
         emb_path = index_dir / "embeddings.npy"
         meta_path = index_dir / "dense_meta.json"
+        meta = {
+            "model": model_name,
+            "doc_ids": list(doc_ids),
+            "text_hash": hashlib.sha256(
+                json.dumps(list(texts)).encode("utf-8")
+            ).hexdigest(),
+        }
         if emb_path.exists() and meta_path.exists():
-            meta = json.loads(meta_path.read_text(encoding="utf-8"))
-            if meta["doc_ids"] == doc_ids and meta["model"] == model_name:
+            if json.loads(meta_path.read_text(encoding="utf-8")) == meta:
                 idx.emb = np.load(emb_path)
                 return idx
         idx.fit(texts)
         index_dir.mkdir(parents=True, exist_ok=True)
         np.save(emb_path, idx.emb)
-        meta_path.write_text(
-            json.dumps({"model": model_name, "doc_ids": doc_ids}), encoding="utf-8"
-        )
+        meta_path.write_text(json.dumps(meta), encoding="utf-8")
         return idx
